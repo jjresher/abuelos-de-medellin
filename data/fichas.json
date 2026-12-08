@@ -1,0 +1,1244 @@
+{
+ "version": 1,
+ "territorios": {
+  "01": {
+   "nombre": "Popular",
+   "personas_por_hogar": {
+    "valor": 2.7,
+    "unidad": "personas",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2026 (DAP, proyecciones 2018–2030: población ÷ hogares)",
+    "estado": "estimado"
+   },
+   "estrato_predominante": {
+    "valor": 1,
+    "unidad": "estrato",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "estrato con más manzanas, base catastral consultada el 2026-10-24",
+    "estado": "estimado"
+   },
+   "imcv": {
+    "valor": 35.07,
+    "unidad": "puntos",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2024 (ECV, Alcaldía de Medellín)",
+    "estado": "observado"
+   },
+   "pobreza_multidimensional": {
+    "valor": 20.93,
+    "unidad": "%",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2024 (ECV, Alcaldía de Medellín)",
+    "estado": "observado"
+   },
+   "equipamientos_salud": {
+    "valor": 3,
+    "unidad": "equipamientos",
+    "fuente": "MMD-EQUIPAMIENTOS",
+    "vigencia": "capa vigente del POT (Acuerdo 48 de 2014), capas al 2026",
+    "estado": "observado"
+   },
+   "equipamientos_asistencia_social": {
+    "valor": 4,
+    "unidad": "equipamientos",
+    "fuente": "MMD-EQUIPAMIENTOS",
+    "vigencia": "capa vigente del POT (Acuerdo 48 de 2014), capas al 2026",
+    "estado": "observado"
+   },
+   "estaciones_metro": {
+    "valor": 3,
+    "unidad": "estaciones",
+    "fuente": "MMD-METRO",
+    "vigencia": "2026 (Metro, cable y tranvía; sin Metroplús)",
+    "estado": "observado"
+   },
+   "pct_area_amenaza_alta": {
+    "valor": 22.6,
+    "unidad": "%",
+    "fuente": "MMD-TERRITORIO",
+    "vigencia": "POT (Acuerdo 48 de 2014), capas actualizadas al 17 de julio de 2026",
+    "estado": "observado"
+   }
+  },
+  "02": {
+   "nombre": "Santa Cruz",
+   "personas_por_hogar": {
+    "valor": 2.81,
+    "unidad": "personas",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2026 (DAP, proyecciones 2018–2030: población ÷ hogares)",
+    "estado": "estimado"
+   },
+   "estrato_predominante": {
+    "valor": 2,
+    "unidad": "estrato",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "estrato con más manzanas, base catastral consultada el 2026-10-24",
+    "estado": "estimado"
+   },
+   "imcv": {
+    "valor": 37.77,
+    "unidad": "puntos",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2024 (ECV, Alcaldía de Medellín)",
+    "estado": "observado"
+   },
+   "pobreza_multidimensional": {
+    "valor": 15.56,
+    "unidad": "%",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2024 (ECV, Alcaldía de Medellín)",
+    "estado": "observado"
+   },
+   "equipamientos_salud": {
+    "valor": 3,
+    "unidad": "equipamientos",
+    "fuente": "MMD-EQUIPAMIENTOS",
+    "vigencia": "capa vigente del POT (Acuerdo 48 de 2014), capas al 2026",
+    "estado": "observado"
+   },
+   "equipamientos_asistencia_social": {
+    "valor": 3,
+    "unidad": "equipamientos",
+    "fuente": "MMD-EQUIPAMIENTOS",
+    "vigencia": "capa vigente del POT (Acuerdo 48 de 2014), capas al 2026",
+    "estado": "observado"
+   },
+   "estaciones_metro": {
+    "valor": 1,
+    "unidad": "estaciones",
+    "fuente": "MMD-METRO",
+    "vigencia": "2026 (Metro, cable y tranvía; sin Metroplús)",
+    "estado": "observado"
+   },
+   "pct_area_amenaza_alta": {
+    "valor": 8.4,
+    "unidad": "%",
+    "fuente": "MMD-TERRITORIO",
+    "vigencia": "POT (Acuerdo 48 de 2014), capas actualizadas al 17 de julio de 2026",
+    "estado": "observado"
+   }
+  },
+  "03": {
+   "nombre": "Manrique",
+   "personas_por_hogar": {
+    "valor": 2.66,
+    "unidad": "personas",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2026 (DAP, proyecciones 2018–2030: población ÷ hogares)",
+    "estado": "estimado"
+   },
+   "estrato_predominante": {
+    "valor": 1,
+    "unidad": "estrato",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "estrato con más manzanas, base catastral consultada el 2026-10-24",
+    "estado": "estimado"
+   },
+   "imcv": {
+    "valor": 38.09,
+    "unidad": "puntos",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2024 (ECV, Alcaldía de Medellín)",
+    "estado": "observado"
+   },
+   "pobreza_multidimensional": {
+    "valor": 16.84,
+    "unidad": "%",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2024 (ECV, Alcaldía de Medellín)",
+    "estado": "observado"
+   },
+   "equipamientos_salud": {
+    "valor": 3,
+    "unidad": "equipamientos",
+    "fuente": "MMD-EQUIPAMIENTOS",
+    "vigencia": "capa vigente del POT (Acuerdo 48 de 2014), capas al 2026",
+    "estado": "observado"
+   },
+   "equipamientos_asistencia_social": {
+    "valor": 2,
+    "unidad": "equipamientos",
+    "fuente": "MMD-EQUIPAMIENTOS",
+    "vigencia": "capa vigente del POT (Acuerdo 48 de 2014), capas al 2026",
+    "estado": "observado"
+   },
+   "estaciones_metro": {
+    "valor": 0,
+    "unidad": "estaciones",
+    "fuente": "MMD-METRO",
+    "vigencia": "2026 (Metro, cable y tranvía; sin Metroplús)",
+    "estado": "observado"
+   },
+   "pct_area_amenaza_alta": {
+    "valor": 24.8,
+    "unidad": "%",
+    "fuente": "MMD-TERRITORIO",
+    "vigencia": "POT (Acuerdo 48 de 2014), capas actualizadas al 17 de julio de 2026",
+    "estado": "observado"
+   }
+  },
+  "04": {
+   "nombre": "Aranjuez",
+   "personas_por_hogar": {
+    "valor": 2.57,
+    "unidad": "personas",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2026 (DAP, proyecciones 2018–2030: población ÷ hogares)",
+    "estado": "estimado"
+   },
+   "estrato_predominante": {
+    "valor": 2,
+    "unidad": "estrato",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "estrato con más manzanas, base catastral consultada el 2026-10-24",
+    "estado": "estimado"
+   },
+   "imcv": {
+    "valor": 43.79,
+    "unidad": "puntos",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2024 (ECV, Alcaldía de Medellín)",
+    "estado": "observado"
+   },
+   "pobreza_multidimensional": {
+    "valor": 13.1,
+    "unidad": "%",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2024 (ECV, Alcaldía de Medellín)",
+    "estado": "observado"
+   },
+   "equipamientos_salud": {
+    "valor": 5,
+    "unidad": "equipamientos",
+    "fuente": "MMD-EQUIPAMIENTOS",
+    "vigencia": "capa vigente del POT (Acuerdo 48 de 2014), capas al 2026",
+    "estado": "observado"
+   },
+   "equipamientos_asistencia_social": {
+    "valor": 2,
+    "unidad": "equipamientos",
+    "fuente": "MMD-EQUIPAMIENTOS",
+    "vigencia": "capa vigente del POT (Acuerdo 48 de 2014), capas al 2026",
+    "estado": "observado"
+   },
+   "estaciones_metro": {
+    "valor": 1,
+    "unidad": "estaciones",
+    "fuente": "MMD-METRO",
+    "vigencia": "2026 (Metro, cable y tranvía; sin Metroplús)",
+    "estado": "observado"
+   },
+   "pct_area_amenaza_alta": {
+    "valor": 4.2,
+    "unidad": "%",
+    "fuente": "MMD-TERRITORIO",
+    "vigencia": "POT (Acuerdo 48 de 2014), capas actualizadas al 17 de julio de 2026",
+    "estado": "observado"
+   }
+  },
+  "05": {
+   "nombre": "Castilla",
+   "personas_por_hogar": {
+    "valor": 2.72,
+    "unidad": "personas",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2026 (DAP, proyecciones 2018–2030: población ÷ hogares)",
+    "estado": "estimado"
+   },
+   "estrato_predominante": {
+    "valor": 3,
+    "unidad": "estrato",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "estrato con más manzanas, base catastral consultada el 2026-10-24",
+    "estado": "estimado"
+   },
+   "imcv": {
+    "valor": 48.41,
+    "unidad": "puntos",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2024 (ECV, Alcaldía de Medellín)",
+    "estado": "observado"
+   },
+   "pobreza_multidimensional": {
+    "valor": 8.49,
+    "unidad": "%",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2024 (ECV, Alcaldía de Medellín)",
+    "estado": "observado"
+   },
+   "equipamientos_salud": {
+    "valor": 5,
+    "unidad": "equipamientos",
+    "fuente": "MMD-EQUIPAMIENTOS",
+    "vigencia": "capa vigente del POT (Acuerdo 48 de 2014), capas al 2026",
+    "estado": "observado"
+   },
+   "equipamientos_asistencia_social": {
+    "valor": 8,
+    "unidad": "equipamientos",
+    "fuente": "MMD-EQUIPAMIENTOS",
+    "vigencia": "capa vigente del POT (Acuerdo 48 de 2014), capas al 2026",
+    "estado": "observado"
+   },
+   "estaciones_metro": {
+    "valor": 6,
+    "unidad": "estaciones",
+    "fuente": "MMD-METRO",
+    "vigencia": "2026 (Metro, cable y tranvía; sin Metroplús)",
+    "estado": "observado"
+   },
+   "pct_area_amenaza_alta": {
+    "valor": 1.3,
+    "unidad": "%",
+    "fuente": "MMD-TERRITORIO",
+    "vigencia": "POT (Acuerdo 48 de 2014), capas actualizadas al 17 de julio de 2026",
+    "estado": "observado"
+   }
+  },
+  "06": {
+   "nombre": "Doce de Octubre",
+   "personas_por_hogar": {
+    "valor": 2.89,
+    "unidad": "personas",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2026 (DAP, proyecciones 2018–2030: población ÷ hogares)",
+    "estado": "estimado"
+   },
+   "estrato_predominante": {
+    "valor": 2,
+    "unidad": "estrato",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "estrato con más manzanas, base catastral consultada el 2026-10-24",
+    "estado": "estimado"
+   },
+   "imcv": {
+    "valor": 41.5,
+    "unidad": "puntos",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2024 (ECV, Alcaldía de Medellín)",
+    "estado": "observado"
+   },
+   "pobreza_multidimensional": {
+    "valor": 11.41,
+    "unidad": "%",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2024 (ECV, Alcaldía de Medellín)",
+    "estado": "observado"
+   },
+   "equipamientos_salud": {
+    "valor": 4,
+    "unidad": "equipamientos",
+    "fuente": "MMD-EQUIPAMIENTOS",
+    "vigencia": "capa vigente del POT (Acuerdo 48 de 2014), capas al 2026",
+    "estado": "observado"
+   },
+   "equipamientos_asistencia_social": {
+    "valor": 6,
+    "unidad": "equipamientos",
+    "fuente": "MMD-EQUIPAMIENTOS",
+    "vigencia": "capa vigente del POT (Acuerdo 48 de 2014), capas al 2026",
+    "estado": "observado"
+   },
+   "estaciones_metro": {
+    "valor": 2,
+    "unidad": "estaciones",
+    "fuente": "MMD-METRO",
+    "vigencia": "2026 (Metro, cable y tranvía; sin Metroplús)",
+    "estado": "observado"
+   },
+   "pct_area_amenaza_alta": {
+    "valor": 1.8,
+    "unidad": "%",
+    "fuente": "MMD-TERRITORIO",
+    "vigencia": "POT (Acuerdo 48 de 2014), capas actualizadas al 17 de julio de 2026",
+    "estado": "observado"
+   }
+  },
+  "07": {
+   "nombre": "Robledo",
+   "personas_por_hogar": {
+    "valor": 2.64,
+    "unidad": "personas",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2026 (DAP, proyecciones 2018–2030: población ÷ hogares)",
+    "estado": "estimado"
+   },
+   "estrato_predominante": {
+    "valor": 2,
+    "unidad": "estrato",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "estrato con más manzanas, base catastral consultada el 2026-10-24",
+    "estado": "estimado"
+   },
+   "imcv": {
+    "valor": 45.07,
+    "unidad": "puntos",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2024 (ECV, Alcaldía de Medellín)",
+    "estado": "observado"
+   },
+   "pobreza_multidimensional": {
+    "valor": 12.91,
+    "unidad": "%",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2024 (ECV, Alcaldía de Medellín)",
+    "estado": "observado"
+   },
+   "equipamientos_salud": {
+    "valor": 9,
+    "unidad": "equipamientos",
+    "fuente": "MMD-EQUIPAMIENTOS",
+    "vigencia": "capa vigente del POT (Acuerdo 48 de 2014), capas al 2026",
+    "estado": "observado"
+   },
+   "equipamientos_asistencia_social": {
+    "valor": 5,
+    "unidad": "equipamientos",
+    "fuente": "MMD-EQUIPAMIENTOS",
+    "vigencia": "capa vigente del POT (Acuerdo 48 de 2014), capas al 2026",
+    "estado": "observado"
+   },
+   "estaciones_metro": {
+    "valor": 1,
+    "unidad": "estaciones",
+    "fuente": "MMD-METRO",
+    "vigencia": "2026 (Metro, cable y tranvía; sin Metroplús)",
+    "estado": "observado"
+   },
+   "pct_area_amenaza_alta": {
+    "valor": 8.1,
+    "unidad": "%",
+    "fuente": "MMD-TERRITORIO",
+    "vigencia": "POT (Acuerdo 48 de 2014), capas actualizadas al 17 de julio de 2026",
+    "estado": "observado"
+   }
+  },
+  "08": {
+   "nombre": "Villa Hermosa",
+   "personas_por_hogar": {
+    "valor": 2.51,
+    "unidad": "personas",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2026 (DAP, proyecciones 2018–2030: población ÷ hogares)",
+    "estado": "estimado"
+   },
+   "estrato_predominante": {
+    "valor": 1,
+    "unidad": "estrato",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "estrato con más manzanas, base catastral consultada el 2026-10-24",
+    "estado": "estimado"
+   },
+   "imcv": {
+    "valor": 38.94,
+    "unidad": "puntos",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2024 (ECV, Alcaldía de Medellín)",
+    "estado": "observado"
+   },
+   "pobreza_multidimensional": {
+    "valor": 17.34,
+    "unidad": "%",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2024 (ECV, Alcaldía de Medellín)",
+    "estado": "observado"
+   },
+   "equipamientos_salud": {
+    "valor": 5,
+    "unidad": "equipamientos",
+    "fuente": "MMD-EQUIPAMIENTOS",
+    "vigencia": "capa vigente del POT (Acuerdo 48 de 2014), capas al 2026",
+    "estado": "observado"
+   },
+   "equipamientos_asistencia_social": {
+    "valor": 4,
+    "unidad": "equipamientos",
+    "fuente": "MMD-EQUIPAMIENTOS",
+    "vigencia": "capa vigente del POT (Acuerdo 48 de 2014), capas al 2026",
+    "estado": "observado"
+   },
+   "estaciones_metro": {
+    "valor": 4,
+    "unidad": "estaciones",
+    "fuente": "MMD-METRO",
+    "vigencia": "2026 (Metro, cable y tranvía; sin Metroplús)",
+    "estado": "observado"
+   },
+   "pct_area_amenaza_alta": {
+    "valor": 19.4,
+    "unidad": "%",
+    "fuente": "MMD-TERRITORIO",
+    "vigencia": "POT (Acuerdo 48 de 2014), capas actualizadas al 17 de julio de 2026",
+    "estado": "observado"
+   }
+  },
+  "09": {
+   "nombre": "Buenos Aires",
+   "personas_por_hogar": {
+    "valor": 2.62,
+    "unidad": "personas",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2026 (DAP, proyecciones 2018–2030: población ÷ hogares)",
+    "estado": "estimado"
+   },
+   "estrato_predominante": {
+    "valor": 3,
+    "unidad": "estrato",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "estrato con más manzanas, base catastral consultada el 2026-10-24",
+    "estado": "estimado"
+   },
+   "imcv": {
+    "valor": 47.98,
+    "unidad": "puntos",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2024 (ECV, Alcaldía de Medellín)",
+    "estado": "observado"
+   },
+   "pobreza_multidimensional": {
+    "valor": 13.64,
+    "unidad": "%",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2024 (ECV, Alcaldía de Medellín)",
+    "estado": "observado"
+   },
+   "equipamientos_salud": {
+    "valor": 5,
+    "unidad": "equipamientos",
+    "fuente": "MMD-EQUIPAMIENTOS",
+    "vigencia": "capa vigente del POT (Acuerdo 48 de 2014), capas al 2026",
+    "estado": "observado"
+   },
+   "equipamientos_asistencia_social": {
+    "valor": 7,
+    "unidad": "equipamientos",
+    "fuente": "MMD-EQUIPAMIENTOS",
+    "vigencia": "capa vigente del POT (Acuerdo 48 de 2014), capas al 2026",
+    "estado": "observado"
+   },
+   "estaciones_metro": {
+    "valor": 7,
+    "unidad": "estaciones",
+    "fuente": "MMD-METRO",
+    "vigencia": "2026 (Metro, cable y tranvía; sin Metroplús)",
+    "estado": "observado"
+   },
+   "pct_area_amenaza_alta": {
+    "valor": 7.0,
+    "unidad": "%",
+    "fuente": "MMD-TERRITORIO",
+    "vigencia": "POT (Acuerdo 48 de 2014), capas actualizadas al 17 de julio de 2026",
+    "estado": "observado"
+   }
+  },
+  "10": {
+   "nombre": "La Candelaria",
+   "personas_por_hogar": {
+    "valor": 2.0,
+    "unidad": "personas",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2026 (DAP, proyecciones 2018–2030: población ÷ hogares)",
+    "estado": "estimado"
+   },
+   "estrato_predominante": {
+    "valor": 3,
+    "unidad": "estrato",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "estrato con más manzanas, base catastral consultada el 2026-10-24",
+    "estado": "estimado"
+   },
+   "imcv": {
+    "valor": 52.96,
+    "unidad": "puntos",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2024 (ECV, Alcaldía de Medellín)",
+    "estado": "observado"
+   },
+   "pobreza_multidimensional": {
+    "valor": 9.51,
+    "unidad": "%",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2024 (ECV, Alcaldía de Medellín)",
+    "estado": "observado"
+   },
+   "equipamientos_salud": {
+    "valor": 17,
+    "unidad": "equipamientos",
+    "fuente": "MMD-EQUIPAMIENTOS",
+    "vigencia": "capa vigente del POT (Acuerdo 48 de 2014), capas al 2026",
+    "estado": "observado"
+   },
+   "equipamientos_asistencia_social": {
+    "valor": 6,
+    "unidad": "equipamientos",
+    "fuente": "MMD-EQUIPAMIENTOS",
+    "vigencia": "capa vigente del POT (Acuerdo 48 de 2014), capas al 2026",
+    "estado": "observado"
+   },
+   "estaciones_metro": {
+    "valor": 12,
+    "unidad": "estaciones",
+    "fuente": "MMD-METRO",
+    "vigencia": "2026 (Metro, cable y tranvía; sin Metroplús)",
+    "estado": "observado"
+   },
+   "pct_area_amenaza_alta": {
+    "valor": 0.6,
+    "unidad": "%",
+    "fuente": "MMD-TERRITORIO",
+    "vigencia": "POT (Acuerdo 48 de 2014), capas actualizadas al 17 de julio de 2026",
+    "estado": "observado"
+   }
+  },
+  "11": {
+   "nombre": "Laureles Estadio",
+   "personas_por_hogar": {
+    "valor": 2.29,
+    "unidad": "personas",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2026 (DAP, proyecciones 2018–2030: población ÷ hogares)",
+    "estado": "estimado"
+   },
+   "estrato_predominante": {
+    "valor": 5,
+    "unidad": "estrato",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "estrato con más manzanas, base catastral consultada el 2026-10-24",
+    "estado": "estimado"
+   },
+   "imcv": {
+    "valor": 67.79,
+    "unidad": "puntos",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2024 (ECV, Alcaldía de Medellín)",
+    "estado": "observado"
+   },
+   "pobreza_multidimensional": {
+    "valor": 2.1,
+    "unidad": "%",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2024 (ECV, Alcaldía de Medellín)",
+    "estado": "observado"
+   },
+   "equipamientos_salud": {
+    "valor": 7,
+    "unidad": "equipamientos",
+    "fuente": "MMD-EQUIPAMIENTOS",
+    "vigencia": "capa vigente del POT (Acuerdo 48 de 2014), capas al 2026",
+    "estado": "observado"
+   },
+   "equipamientos_asistencia_social": {
+    "valor": 0,
+    "unidad": "equipamientos",
+    "fuente": "MMD-EQUIPAMIENTOS",
+    "vigencia": "capa vigente del POT (Acuerdo 48 de 2014), capas al 2026",
+    "estado": "observado"
+   },
+   "estaciones_metro": {
+    "valor": 3,
+    "unidad": "estaciones",
+    "fuente": "MMD-METRO",
+    "vigencia": "2026 (Metro, cable y tranvía; sin Metroplús)",
+    "estado": "observado"
+   },
+   "pct_area_amenaza_alta": {
+    "valor": 0.7,
+    "unidad": "%",
+    "fuente": "MMD-TERRITORIO",
+    "vigencia": "POT (Acuerdo 48 de 2014), capas actualizadas al 17 de julio de 2026",
+    "estado": "observado"
+   }
+  },
+  "12": {
+   "nombre": "La América",
+   "personas_por_hogar": {
+    "valor": 2.33,
+    "unidad": "personas",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2026 (DAP, proyecciones 2018–2030: población ÷ hogares)",
+    "estado": "estimado"
+   },
+   "estrato_predominante": {
+    "valor": 4,
+    "unidad": "estrato",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "estrato con más manzanas, base catastral consultada el 2026-10-24",
+    "estado": "estimado"
+   },
+   "imcv": {
+    "valor": 60.09,
+    "unidad": "puntos",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2024 (ECV, Alcaldía de Medellín)",
+    "estado": "observado"
+   },
+   "pobreza_multidimensional": {
+    "valor": 3.35,
+    "unidad": "%",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2024 (ECV, Alcaldía de Medellín)",
+    "estado": "observado"
+   },
+   "equipamientos_salud": {
+    "valor": 3,
+    "unidad": "equipamientos",
+    "fuente": "MMD-EQUIPAMIENTOS",
+    "vigencia": "capa vigente del POT (Acuerdo 48 de 2014), capas al 2026",
+    "estado": "observado"
+   },
+   "equipamientos_asistencia_social": {
+    "valor": 3,
+    "unidad": "equipamientos",
+    "fuente": "MMD-EQUIPAMIENTOS",
+    "vigencia": "capa vigente del POT (Acuerdo 48 de 2014), capas al 2026",
+    "estado": "observado"
+   },
+   "estaciones_metro": {
+    "valor": 1,
+    "unidad": "estaciones",
+    "fuente": "MMD-METRO",
+    "vigencia": "2026 (Metro, cable y tranvía; sin Metroplús)",
+    "estado": "observado"
+   },
+   "pct_area_amenaza_alta": {
+    "valor": 0.9,
+    "unidad": "%",
+    "fuente": "MMD-TERRITORIO",
+    "vigencia": "POT (Acuerdo 48 de 2014), capas actualizadas al 17 de julio de 2026",
+    "estado": "observado"
+   }
+  },
+  "13": {
+   "nombre": "San Javier",
+   "personas_por_hogar": {
+    "valor": 2.58,
+    "unidad": "personas",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2026 (DAP, proyecciones 2018–2030: población ÷ hogares)",
+    "estado": "estimado"
+   },
+   "estrato_predominante": {
+    "valor": 1,
+    "unidad": "estrato",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "estrato con más manzanas, base catastral consultada el 2026-10-24",
+    "estado": "estimado"
+   },
+   "imcv": {
+    "valor": 41.23,
+    "unidad": "puntos",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2024 (ECV, Alcaldía de Medellín)",
+    "estado": "observado"
+   },
+   "pobreza_multidimensional": {
+    "valor": 10.78,
+    "unidad": "%",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2024 (ECV, Alcaldía de Medellín)",
+    "estado": "observado"
+   },
+   "equipamientos_salud": {
+    "valor": 3,
+    "unidad": "equipamientos",
+    "fuente": "MMD-EQUIPAMIENTOS",
+    "vigencia": "capa vigente del POT (Acuerdo 48 de 2014), capas al 2026",
+    "estado": "observado"
+   },
+   "equipamientos_asistencia_social": {
+    "valor": 2,
+    "unidad": "equipamientos",
+    "fuente": "MMD-EQUIPAMIENTOS",
+    "vigencia": "capa vigente del POT (Acuerdo 48 de 2014), capas al 2026",
+    "estado": "observado"
+   },
+   "estaciones_metro": {
+    "valor": 3,
+    "unidad": "estaciones",
+    "fuente": "MMD-METRO",
+    "vigencia": "2026 (Metro, cable y tranvía; sin Metroplús)",
+    "estado": "observado"
+   },
+   "pct_area_amenaza_alta": {
+    "valor": 10.1,
+    "unidad": "%",
+    "fuente": "MMD-TERRITORIO",
+    "vigencia": "POT (Acuerdo 48 de 2014), capas actualizadas al 17 de julio de 2026",
+    "estado": "observado"
+   }
+  },
+  "14": {
+   "nombre": "El Poblado",
+   "personas_por_hogar": {
+    "valor": 2.29,
+    "unidad": "personas",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2026 (DAP, proyecciones 2018–2030: población ÷ hogares)",
+    "estado": "estimado"
+   },
+   "estrato_predominante": {
+    "valor": 6,
+    "unidad": "estrato",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "estrato con más manzanas, base catastral consultada el 2026-10-24",
+    "estado": "estimado"
+   },
+   "imcv": {
+    "valor": 76.26,
+    "unidad": "puntos",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2024 (ECV, Alcaldía de Medellín)",
+    "estado": "observado"
+   },
+   "pobreza_multidimensional": {
+    "valor": 0.26,
+    "unidad": "%",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2024 (ECV, Alcaldía de Medellín)",
+    "estado": "observado"
+   },
+   "equipamientos_salud": {
+    "valor": 10,
+    "unidad": "equipamientos",
+    "fuente": "MMD-EQUIPAMIENTOS",
+    "vigencia": "capa vigente del POT (Acuerdo 48 de 2014), capas al 2026",
+    "estado": "observado"
+   },
+   "equipamientos_asistencia_social": {
+    "valor": 6,
+    "unidad": "equipamientos",
+    "fuente": "MMD-EQUIPAMIENTOS",
+    "vigencia": "capa vigente del POT (Acuerdo 48 de 2014), capas al 2026",
+    "estado": "observado"
+   },
+   "estaciones_metro": {
+    "valor": 3,
+    "unidad": "estaciones",
+    "fuente": "MMD-METRO",
+    "vigencia": "2026 (Metro, cable y tranvía; sin Metroplús)",
+    "estado": "observado"
+   },
+   "pct_area_amenaza_alta": {
+    "valor": 1.7,
+    "unidad": "%",
+    "fuente": "MMD-TERRITORIO",
+    "vigencia": "POT (Acuerdo 48 de 2014), capas actualizadas al 17 de julio de 2026",
+    "estado": "observado"
+   }
+  },
+  "15": {
+   "nombre": "Guayabal",
+   "personas_por_hogar": {
+    "valor": 2.59,
+    "unidad": "personas",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2026 (DAP, proyecciones 2018–2030: población ÷ hogares)",
+    "estado": "estimado"
+   },
+   "estrato_predominante": {
+    "valor": 3,
+    "unidad": "estrato",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "estrato con más manzanas, base catastral consultada el 2026-10-24",
+    "estado": "estimado"
+   },
+   "imcv": {
+    "valor": 52.4,
+    "unidad": "puntos",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2024 (ECV, Alcaldía de Medellín)",
+    "estado": "observado"
+   },
+   "pobreza_multidimensional": {
+    "valor": 0.77,
+    "unidad": "%",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2024 (ECV, Alcaldía de Medellín)",
+    "estado": "observado"
+   },
+   "equipamientos_salud": {
+    "valor": 3,
+    "unidad": "equipamientos",
+    "fuente": "MMD-EQUIPAMIENTOS",
+    "vigencia": "capa vigente del POT (Acuerdo 48 de 2014), capas al 2026",
+    "estado": "observado"
+   },
+   "equipamientos_asistencia_social": {
+    "valor": 2,
+    "unidad": "equipamientos",
+    "fuente": "MMD-EQUIPAMIENTOS",
+    "vigencia": "capa vigente del POT (Acuerdo 48 de 2014), capas al 2026",
+    "estado": "observado"
+   },
+   "estaciones_metro": {
+    "valor": 0,
+    "unidad": "estaciones",
+    "fuente": "MMD-METRO",
+    "vigencia": "2026 (Metro, cable y tranvía; sin Metroplús)",
+    "estado": "observado"
+   },
+   "pct_area_amenaza_alta": {
+    "valor": 0.5,
+    "unidad": "%",
+    "fuente": "MMD-TERRITORIO",
+    "vigencia": "POT (Acuerdo 48 de 2014), capas actualizadas al 17 de julio de 2026",
+    "estado": "observado"
+   }
+  },
+  "16": {
+   "nombre": "Belén",
+   "personas_por_hogar": {
+    "valor": 2.54,
+    "unidad": "personas",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2026 (DAP, proyecciones 2018–2030: población ÷ hogares)",
+    "estado": "estimado"
+   },
+   "estrato_predominante": {
+    "valor": 3,
+    "unidad": "estrato",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "estrato con más manzanas, base catastral consultada el 2026-10-24",
+    "estado": "estimado"
+   },
+   "imcv": {
+    "valor": 54.77,
+    "unidad": "puntos",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2024 (ECV, Alcaldía de Medellín)",
+    "estado": "observado"
+   },
+   "pobreza_multidimensional": {
+    "valor": 7.32,
+    "unidad": "%",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2024 (ECV, Alcaldía de Medellín)",
+    "estado": "observado"
+   },
+   "equipamientos_salud": {
+    "valor": 6,
+    "unidad": "equipamientos",
+    "fuente": "MMD-EQUIPAMIENTOS",
+    "vigencia": "capa vigente del POT (Acuerdo 48 de 2014), capas al 2026",
+    "estado": "observado"
+   },
+   "equipamientos_asistencia_social": {
+    "valor": 3,
+    "unidad": "equipamientos",
+    "fuente": "MMD-EQUIPAMIENTOS",
+    "vigencia": "capa vigente del POT (Acuerdo 48 de 2014), capas al 2026",
+    "estado": "observado"
+   },
+   "estaciones_metro": {
+    "valor": 0,
+    "unidad": "estaciones",
+    "fuente": "MMD-METRO",
+    "vigencia": "2026 (Metro, cable y tranvía; sin Metroplús)",
+    "estado": "observado"
+   },
+   "pct_area_amenaza_alta": {
+    "valor": 1.1,
+    "unidad": "%",
+    "fuente": "MMD-TERRITORIO",
+    "vigencia": "POT (Acuerdo 48 de 2014), capas actualizadas al 17 de julio de 2026",
+    "estado": "observado"
+   }
+  },
+  "50": {
+   "nombre": "San Sebastián de Palmitas",
+   "personas_por_hogar": {
+    "valor": 2.49,
+    "unidad": "personas",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2026 (DAP, proyecciones 2018–2030: población ÷ hogares)",
+    "estado": "estimado"
+   },
+   "estrato_predominante": {
+    "valor": 2,
+    "unidad": "estrato",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "estrato con más manzanas, base catastral consultada el 2026-10-24",
+    "estado": "estimado"
+   },
+   "imcv": {
+    "valor": 42.11,
+    "unidad": "puntos",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2024 (ECV, Alcaldía de Medellín)",
+    "estado": "observado"
+   },
+   "pobreza_multidimensional": {
+    "valor": 24.88,
+    "unidad": "%",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2024 (ECV, Alcaldía de Medellín)",
+    "estado": "observado"
+   },
+   "equipamientos_salud": {
+    "valor": 1,
+    "unidad": "equipamientos",
+    "fuente": "MMD-EQUIPAMIENTOS",
+    "vigencia": "capa vigente del POT (Acuerdo 48 de 2014), capas al 2026",
+    "estado": "observado"
+   },
+   "equipamientos_asistencia_social": {
+    "valor": 0,
+    "unidad": "equipamientos",
+    "fuente": "MMD-EQUIPAMIENTOS",
+    "vigencia": "capa vigente del POT (Acuerdo 48 de 2014), capas al 2026",
+    "estado": "observado"
+   },
+   "estaciones_metro": {
+    "valor": 0,
+    "unidad": "estaciones",
+    "fuente": "MMD-METRO",
+    "vigencia": "2026 (Metro, cable y tranvía; sin Metroplús)",
+    "estado": "observado"
+   },
+   "pct_area_amenaza_alta": {
+    "valor": 15.6,
+    "unidad": "%",
+    "fuente": "MMD-TERRITORIO",
+    "vigencia": "POT (Acuerdo 48 de 2014), capas actualizadas al 17 de julio de 2026",
+    "estado": "observado"
+   }
+  },
+  "60": {
+   "nombre": "San Cristóbal",
+   "personas_por_hogar": {
+    "valor": 2.84,
+    "unidad": "personas",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2026 (DAP, proyecciones 2018–2030: población ÷ hogares)",
+    "estado": "estimado"
+   },
+   "estrato_predominante": {
+    "valor": 2,
+    "unidad": "estrato",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "estrato con más manzanas, base catastral consultada el 2026-10-24",
+    "estado": "estimado"
+   },
+   "imcv": {
+    "valor": 40.72,
+    "unidad": "puntos",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2024 (ECV, Alcaldía de Medellín)",
+    "estado": "observado"
+   },
+   "pobreza_multidimensional": {
+    "valor": 11.75,
+    "unidad": "%",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2024 (ECV, Alcaldía de Medellín)",
+    "estado": "observado"
+   },
+   "equipamientos_salud": {
+    "valor": 3,
+    "unidad": "equipamientos",
+    "fuente": "MMD-EQUIPAMIENTOS",
+    "vigencia": "capa vigente del POT (Acuerdo 48 de 2014), capas al 2026",
+    "estado": "observado"
+   },
+   "equipamientos_asistencia_social": {
+    "valor": 10,
+    "unidad": "equipamientos",
+    "fuente": "MMD-EQUIPAMIENTOS",
+    "vigencia": "capa vigente del POT (Acuerdo 48 de 2014), capas al 2026",
+    "estado": "observado"
+   },
+   "estaciones_metro": {
+    "valor": 1,
+    "unidad": "estaciones",
+    "fuente": "MMD-METRO",
+    "vigencia": "2026 (Metro, cable y tranvía; sin Metroplús)",
+    "estado": "observado"
+   },
+   "pct_area_amenaza_alta": {
+    "valor": 9.8,
+    "unidad": "%",
+    "fuente": "MMD-TERRITORIO",
+    "vigencia": "POT (Acuerdo 48 de 2014), capas actualizadas al 17 de julio de 2026",
+    "estado": "observado"
+   }
+  },
+  "70": {
+   "nombre": "Altavista",
+   "personas_por_hogar": {
+    "valor": 2.62,
+    "unidad": "personas",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2026 (DAP, proyecciones 2018–2030: población ÷ hogares)",
+    "estado": "estimado"
+   },
+   "estrato_predominante": {
+    "valor": 2,
+    "unidad": "estrato",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "estrato con más manzanas, base catastral consultada el 2026-10-24",
+    "estado": "estimado"
+   },
+   "imcv": {
+    "valor": 44.32,
+    "unidad": "puntos",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2024 (ECV, Alcaldía de Medellín)",
+    "estado": "observado"
+   },
+   "pobreza_multidimensional": {
+    "valor": 12.5,
+    "unidad": "%",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2024 (ECV, Alcaldía de Medellín)",
+    "estado": "observado"
+   },
+   "equipamientos_salud": {
+    "valor": 1,
+    "unidad": "equipamientos",
+    "fuente": "MMD-EQUIPAMIENTOS",
+    "vigencia": "capa vigente del POT (Acuerdo 48 de 2014), capas al 2026",
+    "estado": "observado"
+   },
+   "equipamientos_asistencia_social": {
+    "valor": 1,
+    "unidad": "equipamientos",
+    "fuente": "MMD-EQUIPAMIENTOS",
+    "vigencia": "capa vigente del POT (Acuerdo 48 de 2014), capas al 2026",
+    "estado": "observado"
+   },
+   "estaciones_metro": {
+    "valor": 0,
+    "unidad": "estaciones",
+    "fuente": "MMD-METRO",
+    "vigencia": "2026 (Metro, cable y tranvía; sin Metroplús)",
+    "estado": "observado"
+   },
+   "pct_area_amenaza_alta": {
+    "valor": 8.5,
+    "unidad": "%",
+    "fuente": "MMD-TERRITORIO",
+    "vigencia": "POT (Acuerdo 48 de 2014), capas actualizadas al 17 de julio de 2026",
+    "estado": "observado"
+   }
+  },
+  "80": {
+   "nombre": "San Antonio de Prado",
+   "personas_por_hogar": {
+    "valor": 2.78,
+    "unidad": "personas",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2026 (DAP, proyecciones 2018–2030: población ÷ hogares)",
+    "estado": "estimado"
+   },
+   "estrato_predominante": {
+    "valor": 3,
+    "unidad": "estrato",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "estrato con más manzanas, base catastral consultada el 2026-10-24",
+    "estado": "estimado"
+   },
+   "imcv": {
+    "valor": 44.63,
+    "unidad": "puntos",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2024 (ECV, Alcaldía de Medellín)",
+    "estado": "observado"
+   },
+   "pobreza_multidimensional": {
+    "valor": 11.44,
+    "unidad": "%",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2024 (ECV, Alcaldía de Medellín)",
+    "estado": "observado"
+   },
+   "equipamientos_salud": {
+    "valor": 2,
+    "unidad": "equipamientos",
+    "fuente": "MMD-EQUIPAMIENTOS",
+    "vigencia": "capa vigente del POT (Acuerdo 48 de 2014), capas al 2026",
+    "estado": "observado"
+   },
+   "equipamientos_asistencia_social": {
+    "valor": 1,
+    "unidad": "equipamientos",
+    "fuente": "MMD-EQUIPAMIENTOS",
+    "vigencia": "capa vigente del POT (Acuerdo 48 de 2014), capas al 2026",
+    "estado": "observado"
+   },
+   "estaciones_metro": {
+    "valor": 0,
+    "unidad": "estaciones",
+    "fuente": "MMD-METRO",
+    "vigencia": "2026 (Metro, cable y tranvía; sin Metroplús)",
+    "estado": "observado"
+   },
+   "pct_area_amenaza_alta": {
+    "valor": 12.9,
+    "unidad": "%",
+    "fuente": "MMD-TERRITORIO",
+    "vigencia": "POT (Acuerdo 48 de 2014), capas actualizadas al 17 de julio de 2026",
+    "estado": "observado"
+   }
+  },
+  "90": {
+   "nombre": "Santa Elena",
+   "personas_por_hogar": {
+    "valor": 2.72,
+    "unidad": "personas",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2026 (DAP, proyecciones 2018–2030: población ÷ hogares)",
+    "estado": "estimado"
+   },
+   "estrato_predominante": {
+    "valor": 2,
+    "unidad": "estrato",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "estrato con más manzanas, base catastral consultada el 2026-10-24",
+    "estado": "estimado"
+   },
+   "imcv": {
+    "valor": 35.65,
+    "unidad": "puntos",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2024 (ECV, Alcaldía de Medellín)",
+    "estado": "observado"
+   },
+   "pobreza_multidimensional": {
+    "valor": 10.08,
+    "unidad": "%",
+    "fuente": "MMD-DEMOGRAFIA",
+    "vigencia": "2024 (ECV, Alcaldía de Medellín)",
+    "estado": "observado"
+   },
+   "equipamientos_salud": {
+    "valor": 1,
+    "unidad": "equipamientos",
+    "fuente": "MMD-EQUIPAMIENTOS",
+    "vigencia": "capa vigente del POT (Acuerdo 48 de 2014), capas al 2026",
+    "estado": "observado"
+   },
+   "equipamientos_asistencia_social": {
+    "valor": 2,
+    "unidad": "equipamientos",
+    "fuente": "MMD-EQUIPAMIENTOS",
+    "vigencia": "capa vigente del POT (Acuerdo 48 de 2014), capas al 2026",
+    "estado": "observado"
+   },
+   "estaciones_metro": {
+    "valor": 1,
+    "unidad": "estaciones",
+    "fuente": "MMD-METRO",
+    "vigencia": "2026 (Metro, cable y tranvía; sin Metroplús)",
+    "estado": "observado"
+   },
+   "pct_area_amenaza_alta": {
+    "valor": 3.6,
+    "unidad": "%",
+    "fuente": "MMD-TERRITORIO",
+    "vigencia": "POT (Acuerdo 48 de 2014), capas actualizadas al 17 de julio de 2026",
+    "estado": "observado"
+   }
+  }
+ }
+}

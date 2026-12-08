@@ -1,0 +1,2300 @@
+{
+  "version": 1,
+  "modelo": "claude-fable-5-2",
+  "generado": "2026-12-02",
+  "decadas": [
+    2000,
+    2010,
+    2020,
+    2030,
+    2040,
+    2050
+  ],
+  "territorios": {
+    "01": {
+      "2000": {
+        "nombre": "Aura Rosa Londoño",
+        "edad": 72,
+        "sexo": "mujer",
+        "vive_con": "con su hija, su yerno y cuatro nietos",
+        "de_que_vive": "Lavó ropa ajena durante más de treinta años y no tiene pensión. Vive de lo que aportan la hija y el yerno, y cuida a los nietos mientras ellos trabajan.",
+        "salud_cerca": "Va caminando despacio, loma abajo y con una nieta, al centro de salud más cercano; para algo mayor tiene que bajar en bus hacia el centro de la ciudad.",
+        "como_se_mueve": "A pie por las escalas de la cuadra, agarrada del pasamanos; sale poco del barrio y cuando lo hace baja en bus acompañada.",
+        "un_dia": "Madruga a despachar a los nietos para la escuela, deja el almuerzo hecho y por la tarde se sienta en la puerta a vigilar que los niños de la cuadra no se alejen.",
+        "frase": "Aquí hay más niños que sillas; yo los cuento cuando llegan de la escuela.",
+        "datos_usados": [
+          "estrato_predominante",
+          "pobreza_multidimensional",
+          "pob_menor_15",
+          "indice",
+          "pct_area_amenaza_alta"
+        ]
+      },
+      "2010": {
+        "nombre": "Bernardo Antonio Zapata",
+        "edad": 67,
+        "sexo": "hombre",
+        "vive_con": "con su esposa y el hijo menor",
+        "de_que_vive": "Fue oficial de construcción por días y nunca completó lo necesario para pensionarse. Hoy atiende una tienda pequeña en la sala de la casa.",
+        "salud_cerca": "Camina hasta el centro de salud más cercano y madruga para alcanzar turno; los exámenes le tocan lejos y va en bus.",
+        "como_se_mueve": "Baja en bus al centro a surtir la tienda y sube las cajas por las escalas con ayuda del hijo; en el barrio todo lo hace a pie.",
+        "un_dia": "Abre la tienda antes de las seis, fía lo que puede a los vecinos, anota todo en un cuaderno y cierra tarde, cuando ya no pasan muchachos por la cuadra.",
+        "frase": "Yo pegué ladrillo en media ciudad y la pensión nunca me alcanzó a salir.",
+        "datos_usados": [
+          "estrato_predominante",
+          "pobreza_multidimensional",
+          "imcv",
+          "pob_menor_15",
+          "pct_area_amenaza_alta"
+        ]
+      },
+      "2020": {
+        "nombre": "Carmen Tulia Higuita",
+        "edad": 84,
+        "sexo": "mujer",
+        "vive_con": "con una nieta y un bisnieto",
+        "de_que_vive": "Fue cocinera en restaurantes del centro, sin contrato estable y sin pensión. Vive de un auxilio para personas mayores y de lo que aporta la nieta.",
+        "salud_cerca": "Tiene cerca uno de los centros de salud de la comuna, pero hay escalas de por medio y va siempre con la nieta; para el especialista bajan en el cable y luego en metro.",
+        "como_se_mueve": "Dentro de la casa se mueve sola; afuera camina del brazo de alguien y descansa en cada descanso de las escalas, y sale del barrio solo para citas médicas.",
+        "un_dia": "Se levanta temprano, dirige el almuerzo desde un banco de la cocina, acompaña al bisnieto con las tareas y por la tarde conversa con las vecinas desde la ventana.",
+        "frase": "Las escalas ya no las bajo sola, pero todavía mando en mi cocina.",
+        "datos_usados": [
+          "estrato_predominante",
+          "pobreza_multidimensional",
+          "equipamientos_salud",
+          "estaciones_metro",
+          "pct_area_amenaza_alta"
+        ]
+      },
+      "2030": {
+        "nombre": "Dora Inés Quintero",
+        "edad": 76,
+        "sexo": "mujer",
+        "vive_con": "sola en su casa, con un inquilino en la pieza de atrás",
+        "de_que_vive": "Fue operaria de confección en una fábrica y alcanzó una pensión pequeña. La completa con el arriendo de la pieza.",
+        "salud_cerca": "Va a pie a uno de los centros de salud de la comuna para los controles; cuando la remiten a otro lado baja en el cable y hace transbordo al metro.",
+        "como_se_mueve": "Camina sin afán hasta la estación del cable, que le queda a unas cuadras, y de ahí se mueve por la ciudad; evita salir cuando llueve porque las escalas se ponen lisas.",
+        "un_dia": "Riega las matas, baja a hacer una vuelta o a visitar a una hermana, y al regreso se sienta con otras vecinas pensionadas a coser y a comentar quién se ha ido del barrio.",
+        "frase": "Con la pensión y el arriendo de la pieza no le debo nada a nadie.",
+        "datos_usados": [
+          "personas_por_hogar",
+          "estaciones_metro",
+          "equipamientos_salud",
+          "pob_65_mas",
+          "indice",
+          "pct_area_amenaza_alta"
+        ]
+      },
+      "2040": {
+        "nombre": "Edgar de Jesús Mosquera",
+        "edad": 69,
+        "sexo": "hombre",
+        "vive_con": "con su compañera; los hijos viven en otras partes de la ciudad",
+        "de_que_vive": "Manejó bus de barrio muchos años, casi siempre sin aportes, y no tiene pensión. Arregla motos en el garaje de la casa y una hija le ayuda cuando el mes está flojo.",
+        "salud_cerca": "Va al centro de salud de la comuna a los controles, caminando con su compañera; para lo demás bajan juntos en el cable.",
+        "como_se_mueve": "En el barrio anda a pie y sube las lomas con calma; para ir lejos usa el cable y el metro, porque ya no le gusta manejar en el tráfico.",
+        "un_dia": "Abre el garaje a media mañana, atiende dos o tres motos de vecinos, almuerza con su compañera y por la tarde saca una silla al andén de una cuadra donde ya se oyen pocos niños.",
+        "frase": "Ya no manejo bus, pero todavía sé qué le suena a cada motor.",
+        "datos_usados": [
+          "personas_por_hogar",
+          "pobreza_multidimensional",
+          "estaciones_metro",
+          "pob_menor_15",
+          "indice",
+          "pct_area_amenaza_alta"
+        ]
+      },
+      "2050": {
+        "nombre": "Flor Alba Giraldo",
+        "edad": 89,
+        "sexo": "mujer",
+        "vive_con": "en un hogar para personas mayores de la comuna, donde comparte habitación con otra señora",
+        "de_que_vive": "Vendió frutas en un puesto de la calle casi toda la vida y no tiene pensión. Recibe un auxilio para personas mayores y lo que le aporta un hijo.",
+        "salud_cerca": "En el hogar la revisa una auxiliar y el centro de salud de la comuna queda cerca; cuando tiene cita, el hijo la lleva en taxi.",
+        "como_se_mueve": "Camina con caminador por los corredores y el patio del hogar; sale poco y siempre acompañada y en carro.",
+        "un_dia": "Desayuna con las compañeras, ayuda a pelar la fruta del refrigerio porque no le gusta estar quieta, recibe la visita del hijo y se acuesta temprano oyendo radio.",
+        "frase": "En este barrio ya somos más viejos que niños, y nos hacemos compañía.",
+        "datos_usados": [
+          "equipamientos_asistencia_social",
+          "equipamientos_salud",
+          "pob_65_mas",
+          "indice",
+          "anio_cruce",
+          "estrato_predominante"
+        ]
+      }
+    },
+    "02": {
+      "2000": {
+        "nombre": "Graciela Úsuga",
+        "edad": 72,
+        "sexo": "mujer",
+        "vive_con": "con su hijo, su nuera y cuatro nietos",
+        "de_que_vive": "Lavó ropa ajena durante años y nunca cotizó, así que no tiene pensión. Vive de lo que aporta su hijo y de los arreglos de costura que hace para las vecinas.",
+        "salud_cerca": "Camina hasta el centro de salud más cercano y madruga para alcanzar turno; si la remiten a un especialista, va en bus con la nuera.",
+        "como_se_mueve": "A pie por la cuadra y el barrio; para ir al centro de la ciudad toma el bus, casi siempre acompañada por un nieto.",
+        "un_dia": "Despacha a los nietos para la escuela, cose junto a la ventana hasta el mediodía y por la tarde vigila las tareas mientras la calle se llena de niños jugando.",
+        "frase": "En esta casa siempre hay un niño pidiendo algo, y a mí me gusta.",
+        "datos_usados": [
+          "estrato_predominante",
+          "personas_por_hogar",
+          "pob_menor_15",
+          "indice"
+        ]
+      },
+      "2010": {
+        "nombre": "Heriberto Zapata",
+        "edad": 67,
+        "sexo": "hombre",
+        "vive_con": "con su esposa, una hija y un nieto adolescente",
+        "de_que_vive": "Fue oficial de construcción, siempre por contrato y sin pensión. Hoy atiende una tienda pequeña que montó en la sala de la casa, y la hija ayuda con los servicios.",
+        "salud_cerca": "Va caminando al centro de salud más cercano para los controles; para exámenes tiene que ir en bus a otra parte de la ciudad y perder la mañana.",
+        "como_se_mueve": "Camina por el barrio para surtir la tienda y toma el bus cuando tiene que ir al centro; ya no carga bultos, se los lleva el nieto.",
+        "un_dia": "Abre la tienda temprano, fía con cuaderno a los vecinos de siempre y cierra tarde, cuando ya no pasan muchachos por la cuadra.",
+        "frase": "Media cuadra la levanté yo; ahora la atiendo desde el mostrador.",
+        "datos_usados": [
+          "estrato_predominante",
+          "pobreza_multidimensional",
+          "pob_menor_15",
+          "indice"
+        ]
+      },
+      "2020": {
+        "nombre": "Inés Cardona",
+        "edad": 84,
+        "sexo": "mujer",
+        "vive_con": "con su hermana menor, también viuda",
+        "de_que_vive": "Fue operaria en una fábrica de confecciones y recibe una pensión pequeña, cosa poco común entre sus vecinas. Con eso sostienen la casa las dos.",
+        "salud_cerca": "Tiene un centro de salud de la comuna a pocas cuadras y va caminando despacio del brazo de su hermana; para citas lejanas un sobrino las lleva.",
+        "como_se_mueve": "Camina distancias cortas por el barrio; cuando necesita ir más lejos, el sobrino la acompaña hasta la estación de metro de la comuna.",
+        "un_dia": "Riega las matas, oye la radio mientras su hermana cocina y por la tarde se sienta en la puerta a saludar a quien pase.",
+        "frase": "Mi pensión es pequeña, pero es mía y con eso mando yo.",
+        "datos_usados": [
+          "estrato_predominante",
+          "equipamientos_salud",
+          "estaciones_metro",
+          "pob_65_mas",
+          "indice"
+        ]
+      },
+      "2030": {
+        "nombre": "Jairo Montoya",
+        "edad": 76,
+        "sexo": "hombre",
+        "vive_con": "solo, con un inquilino joven al que le arrienda una pieza",
+        "de_que_vive": "Fue conductor de bus sin aportes completos y no alcanzó pensión. Vive del arriendo de la pieza, de un auxilio para personas mayores y de lo que le manda una hija.",
+        "salud_cerca": "Va a pie a uno de los centros de salud de la comuna para los controles; si le toca especialista, sale en metro con tiempo de sobra.",
+        "como_se_mueve": "Camina hasta la única estación que tiene la comuna y de ahí se mueve en metro; dentro del barrio todo lo hace a pie y sin afán.",
+        "un_dia": "Sale temprano a hacer vueltas, almuerza en casa, juega dominó con otros jubilados del volante y vuelve antes de que oscurezca.",
+        "frase": "Manejé bus toda la vida y ahora soy pasajero; uno se acostumbra.",
+        "datos_usados": [
+          "pobreza_multidimensional",
+          "imcv",
+          "estaciones_metro",
+          "pob_65_mas",
+          "equipamientos_salud"
+        ]
+      },
+      "2040": {
+        "nombre": "Libia Agudelo",
+        "edad": 90,
+        "sexo": "mujer",
+        "vive_con": "con su hija soltera, que también pasa de los sesenta",
+        "de_que_vive": "Trabajó en casas de familia y nunca tuvo pensión. Vive de un auxilio para personas mayores y de lo que gana la hija, que todavía trabaja por días.",
+        "salud_cerca": "La hija la lleva en taxi al centro de salud de la comuna, y algunos días asiste a un centro de atención para personas mayores cerca de la casa.",
+        "como_se_mueve": "Con caminador y siempre acompañada; sale poco del barrio y para trayectos largos depende de un taxi o de un vecino con carro.",
+        "un_dia": "Desayuna con la hija, pasa la mañana con otras señoras en el centro para personas mayores y por la tarde llama a los nietos que viven lejos.",
+        "frase": "Antes yo cuidaba a todo el mundo; ahora me dejo cuidar un poquito.",
+        "datos_usados": [
+          "equipamientos_asistencia_social",
+          "personas_por_hogar",
+          "pobreza_multidimensional",
+          "indice",
+          "anio_cruce"
+        ]
+      },
+      "2050": {
+        "nombre": "Mauricio Londoño",
+        "edad": 69,
+        "sexo": "hombre",
+        "vive_con": "con su esposa; los dos hijos viven en otras partes de la ciudad",
+        "de_que_vive": "Fue auxiliar de bodega y logró una pensión pequeña. La completa arreglando electrodomésticos a los vecinos.",
+        "salud_cerca": "Va caminando con su esposa al centro de salud de la comuna, donde la sala de espera se llena de gente de su edad; pide las citas con anticipación.",
+        "como_se_mueve": "A pie por el barrio y en metro desde la estación de la comuna cuando va a visitar a los hijos; evita salir en horas de mucha congestión.",
+        "un_dia": "Arregla una licuadora o un ventilador por la mañana, acompaña a su esposa al mercado y por la tarde conversa con los vecinos, casi todos mayores como él.",
+        "frase": "En mi cuadra ya se oyen más radios que niños jugando.",
+        "datos_usados": [
+          "indice",
+          "pob_65_mas",
+          "pob_menor_15",
+          "estaciones_metro",
+          "equipamientos_salud",
+          "anio_cruce"
+        ]
+      }
+    },
+    "03": {
+      "2000": {
+        "nombre": "Natividad Zapata",
+        "edad": 78,
+        "sexo": "mujer",
+        "vive_con": "con su hijo, su nuera y cuatro nietos",
+        "de_que_vive": "Lavó y planchó ropa ajena toda la vida, sin pensión. Vive de lo que aporta su hijo y de vender empanadas los fines de semana.",
+        "salud_cerca": "Camina hasta el centro de salud más cercano, despacio y parando en el camino; para algo más serio baja en bus con la nuera.",
+        "como_se_mueve": "A pie por la cuadra, subiendo y bajando escalas con cuidado; al centro de la ciudad baja en bus, pocas veces.",
+        "un_dia": "Madruga a alistar a los nietos para la escuela, cocina para siete y por la tarde se sienta en la puerta a ver la calle llena de muchachos.",
+        "frase": "En esta cuadra hay más niños que sillas para sentarlos.",
+        "datos_usados": [
+          "estrato_predominante",
+          "pob_menor_15",
+          "indice",
+          "pct_area_amenaza_alta"
+        ]
+      },
+      "2010": {
+        "nombre": "Otilia Arboleda",
+        "edad": 69,
+        "sexo": "mujer",
+        "vive_con": "con su esposo y una nieta adolescente",
+        "de_que_vive": "Cosió en talleres de confección por años, casi siempre sin cotizar, así que no tiene pensión. Atiende una tienda pequeña en la sala de la casa.",
+        "salud_cerca": "Va a pie al centro de salud más cercano para los controles; las citas con especialista le quedan lejos y le toca bajar en bus.",
+        "como_se_mueve": "Camina por el barrio; la loma de regreso la sube despacio cuando trae el surtido. Para ir al centro toma el bus.",
+        "un_dia": "Abre la tienda a las seis, fía lo que puede, cose arreglos entre cliente y cliente y cierra cuando la nieta vuelve del colegio.",
+        "frase": "Yo no me jubilé; cambié la máquina por el mostrador.",
+        "datos_usados": [
+          "estrato_predominante",
+          "pobreza_multidimensional",
+          "pct_area_amenaza_alta",
+          "indice"
+        ]
+      },
+      "2020": {
+        "nombre": "Pastor Higuita",
+        "edad": 84,
+        "sexo": "hombre",
+        "vive_con": "con su hija, que trabaja por días, y un nieto",
+        "de_que_vive": "Fue oficial de construcción, siempre por contrato de obra, sin pensión. Recibe un auxilio para personas mayores y lo que le da su hija.",
+        "salud_cerca": "El centro de salud de la comuna le queda a unas cuadras, pero de subida; va acompañado del nieto. Para exámenes debe bajar en bus.",
+        "como_se_mueve": "Sale poco porque las escalas de su cuadra le cuestan. En la comuna no hay estación de metro, así que cuando baja al centro va en bus, o en taxi si alguien lo acompaña.",
+        "un_dia": "Riega las matas, oye radio, revisa que el nieto haga las tareas y por la tarde se asoma al balcón a saludar a los vecinos que pasan.",
+        "frase": "Ayudé a levantar media ciudad y a mi casa todavía subo a pie.",
+        "datos_usados": [
+          "pobreza_multidimensional",
+          "equipamientos_salud",
+          "estaciones_metro",
+          "pct_area_amenaza_alta",
+          "pob_65_mas"
+        ]
+      },
+      "2030": {
+        "nombre": "Rubiela Monsalve",
+        "edad": 73,
+        "sexo": "mujer",
+        "vive_con": "sola; su hermana vive a dos casas",
+        "de_que_vive": "Trabajó en servicios generales de un colegio y alcanzó una pensión pequeña. Sabe que entre sus vecinas eso no es lo común.",
+        "salud_cerca": "Camina al centro de salud de la comuna para los controles y allá se encuentra con muchos conocidos de su edad; a los especialistas baja en bus.",
+        "como_se_mueve": "A pie por el barrio, con bastón en las bajadas; para salir de la comuna toma bus hasta el metro, porque estación cerca no hay.",
+        "un_dia": "Va por la mañana al grupo de personas mayores, almuerza con la hermana y en la tarde le cuida un rato la niña a una vecina que trabaja.",
+        "frase": "Tengo mi pensión, chiquita, pero mía; eso aquí no es común.",
+        "datos_usados": [
+          "estrato_predominante",
+          "equipamientos_salud",
+          "equipamientos_asistencia_social",
+          "estaciones_metro",
+          "pct_area_amenaza_alta",
+          "indice"
+        ]
+      },
+      "2040": {
+        "nombre": "Socorro Úsuga",
+        "edad": 90,
+        "sexo": "mujer",
+        "vive_con": "con su hija de 68 años, también adulta mayor",
+        "de_que_vive": "Vendió verduras en una plaza de mercado, sin pensión. Vive de un auxilio para personas mayores y de lo que aportan su hija y dos nietos que ya no viven en el barrio.",
+        "salud_cerca": "Casi no puede salir: la hija la lleva en taxi al centro de salud de la comuna cuando hay cita y le reclama los medicamentos.",
+        "como_se_mueve": "Dentro de la casa, con caminador; a la calle solo en carro, porque las escalas de la cuadra ya no las baja.",
+        "un_dia": "Desayuna despacio, desgrana fríjol o dobla ropa para sentirse útil y conversa por la ventana con vecinas casi tan mayores como ella.",
+        "frase": "En esta casa la joven es mi hija, y ya tiene sesenta y ocho.",
+        "datos_usados": [
+          "indice",
+          "pob_65_mas",
+          "anio_cruce",
+          "personas_por_hogar",
+          "pobreza_multidimensional",
+          "pct_area_amenaza_alta"
+        ]
+      },
+      "2050": {
+        "nombre": "Tomás Agudelo",
+        "edad": 66,
+        "sexo": "hombre",
+        "vive_con": "solo, con un inquilino en el segundo piso",
+        "de_que_vive": "Fue conductor de bus y logró una pensión pequeña. La completa con el arriendo del segundo piso.",
+        "salud_cerca": "Va caminando al centro de salud de la comuna, donde la sala de espera suele estar llena de gente de su edad y mayor; para lo demás baja en bus.",
+        "como_se_mueve": "Camina las lomas del barrio a su ritmo, por ejercicio; para ir al resto de la ciudad baja en bus hasta el metro, porque en la comuna no hay estación.",
+        "un_dia": "Camina temprano, desayuna con el inquilino, hace vueltas para dos vecinas mayores que ya no bajan solas y por la tarde ve el partido en la tienda.",
+        "frase": "Crecí en una cuadra llena de niños; ahora casi todos peinamos canas.",
+        "datos_usados": [
+          "indice",
+          "pob_menor_15",
+          "pob_65_mas",
+          "personas_por_hogar",
+          "estaciones_metro",
+          "pct_area_amenaza_alta"
+        ]
+      }
+    },
+    "04": {
+      "2000": {
+        "nombre": "Visitación Cardona",
+        "edad": 78,
+        "sexo": "mujer",
+        "vive_con": "con su hija, su yerno y tres nietos",
+        "de_que_vive": "Fue costurera en su casa y todavía hace arreglos de ropa para los vecinos. No tiene pensión; el resto lo ponen la hija y el yerno.",
+        "salud_cerca": "Camina con una nieta hasta el centro de salud más cercano y espera turno desde temprano.",
+        "como_se_mueve": "Por el barrio va a pie, despacio y casi siempre acompañada; al centro de la ciudad va en bus cuando necesita telas o hilos.",
+        "un_dia": "Cose junto a la ventana toda la mañana, les sirve el almuerzo a los nietos cuando llegan de la escuela y por la tarde entrega los arreglos en la cuadra.",
+        "frase": "En esta cuadra hay más niños que puertas, y a todos les he cosido.",
+        "datos_usados": [
+          "estrato_predominante",
+          "pobreza_multidimensional",
+          "pob_menor_15",
+          "indice"
+        ]
+      },
+      "2010": {
+        "nombre": "Yesid Montoya",
+        "edad": 67,
+        "sexo": "hombre",
+        "vive_con": "con su esposa",
+        "de_que_vive": "Fue obrero en una fábrica textil y recibe una pensión pequeña. La completa haciendo mandados y reparaciones menores para los vecinos.",
+        "salud_cerca": "Va en bus con su esposa al centro de salud más cercano; pide las citas con tiempo porque los turnos se demoran.",
+        "como_se_mueve": "Camina mucho por el barrio y usa el bus para ir al centro de la ciudad a pagar cuentas y hacer vueltas.",
+        "un_dia": "Madruga por costumbre, hace las compras del día, arregla alguna llave o chapa que le encargan y por la tarde se sienta en la acera a conversar con otros jubilados.",
+        "frase": "La fábrica me dejó una pensión pequeña y la costumbre de madrugar.",
+        "datos_usados": [
+          "estrato_predominante",
+          "pob_65_mas",
+          "indice"
+        ]
+      },
+      "2020": {
+        "nombre": "Amparo Zuluaga",
+        "edad": 85,
+        "sexo": "mujer",
+        "vive_con": "sola, con un inquilino al que le arrienda una pieza",
+        "de_que_vive": "Fue cocinera de restaurante y no alcanzó a pensionarse. Vive del arriendo de la pieza, de un auxilio para personas mayores y de lo que le manda un hijo.",
+        "salud_cerca": "Tiene un centro de salud de la comuna a pocas cuadras y va a pie con una vecina; para los exámenes más complicados el hijo la lleva en taxi.",
+        "como_se_mueve": "Camina distancias cortas con bastón; si tiene que salir de la comuna, el hijo la acompaña hasta la estación del metro.",
+        "un_dia": "Prepara el almuerzo temprano, le deja un plato al inquilino, riega las matas y por la tarde habla por teléfono con el hijo.",
+        "frase": "Yo cociné para medio mundo; ahora cocino para mí y para el inquilino.",
+        "datos_usados": [
+          "personas_por_hogar",
+          "estrato_predominante",
+          "equipamientos_salud",
+          "estaciones_metro",
+          "pob_65_mas"
+        ]
+      },
+      "2030": {
+        "nombre": "Bernardo Agudelo",
+        "edad": 71,
+        "sexo": "hombre",
+        "vive_con": "con su esposa y una nieta que estudia",
+        "de_que_vive": "Es zapatero y mantiene un taller pequeño en el garaje de la casa. No tiene pensión; vive de lo que entra al taller y de la ayuda ocasional de una hija.",
+        "salud_cerca": "Va con su esposa al centro de salud de la comuna, a pie o en bus según cómo amanezca de las rodillas.",
+        "como_se_mueve": "Entre la casa y el taller no tiene que salir; para comprar suelas y pegante va en metro al centro de la ciudad.",
+        "un_dia": "Abre el taller a media mañana, arregla lo que le traen los vecinos, casi todos de su edad, y cierra cuando la nieta llega de estudiar.",
+        "frase": "Mientras haya zapatos para arreglar, yo abro el taller.",
+        "datos_usados": [
+          "estrato_predominante",
+          "pobreza_multidimensional",
+          "indice",
+          "anio_cruce",
+          "estaciones_metro"
+        ]
+      },
+      "2040": {
+        "nombre": "Consuelo Ospina",
+        "edad": 90,
+        "sexo": "mujer",
+        "vive_con": "en un hogar para personas mayores de la comuna, donde comparte cuarto con otra residente",
+        "de_que_vive": "Fue maestra de primaria y tiene pensión. Con ella y con un aporte de sus sobrinos paga el hogar.",
+        "salud_cerca": "El personal del hogar la acompaña al centro de salud de la comuna, que queda cerca; van en taxi.",
+        "como_se_mueve": "Dentro del hogar anda con caminador; sale poco, y cuando sale es en taxi con un sobrino.",
+        "un_dia": "Desayuna con las demás residentes, les lee el periódico en voz alta a las que ya no ven bien y por la tarde recibe la visita de algún antiguo alumno o de sus sobrinos.",
+        "frase": "Enseñé a leer a media comuna; algunos alumnos ya son abuelos y me visitan.",
+        "datos_usados": [
+          "equipamientos_asistencia_social",
+          "equipamientos_salud",
+          "pob_65_mas",
+          "indice"
+        ]
+      },
+      "2050": {
+        "nombre": "Danilo Quiceno",
+        "edad": 76,
+        "sexo": "hombre",
+        "vive_con": "con su compañera",
+        "de_que_vive": "Fue taxista y no cotizó lo suficiente para pensionarse. Vive de un auxilio para personas mayores, de la pensión pequeña de su compañera y de lo que aporta una hija.",
+        "salud_cerca": "Va a pie con su compañera al centro de salud de la comuna, que le queda a unas cuadras; cuando hay fila larga se turnan para esperar.",
+        "como_se_mueve": "Ya no maneja; camina por el barrio y usa el metro o el bus para ir a visitar a la hija.",
+        "un_dia": "Camina temprano con su compañera, saluda a los vecinos, casi todos mayores como él, y por la tarde juega dominó en la casa de un amigo.",
+        "frase": "Manejé taxi toda la vida; ahora me llevan a mí y me gusta.",
+        "datos_usados": [
+          "personas_por_hogar",
+          "estrato_predominante",
+          "indice",
+          "pob_menor_15",
+          "estaciones_metro"
+        ]
+      }
+    },
+    "05": {
+      "2000": {
+        "nombre": "Efraín Montoya",
+        "edad": 78,
+        "sexo": "hombre",
+        "vive_con": "con su esposa y una hija soltera",
+        "de_que_vive": "De su pensión de obrero; trabajó toda la vida como operario en una fábrica de textiles.",
+        "salud_cerca": "Va al centro de salud más cercano, a unas cuadras; cuando lo mandan donde un especialista, la hija lo acompaña en bus.",
+        "como_se_mueve": "Camina despacio por la cuadra con bastón y toma bus para ir al centro, casi siempre acompañado.",
+        "un_dia": "Madruga a barrer el andén, se sienta en la puerta a ver pasar a los niños que salen de la escuela y por la tarde juega dominó con dos vecinos.",
+        "frase": "En esta cuadra hay más niños que viejos, y eso me gusta.",
+        "datos_usados": [
+          "estrato_predominante",
+          "pob_menor_15",
+          "indice",
+          "personas_por_hogar"
+        ]
+      },
+      "2010": {
+        "nombre": "Fabiola Restrepo",
+        "edad": 67,
+        "sexo": "mujer",
+        "vive_con": "con su hija, su yerno y dos nietos",
+        "de_que_vive": "Hace arreglos de ropa en la casa y la hija aporta para los gastos. Fue modista por encargo y nunca cotizó a pensión.",
+        "salud_cerca": "Pide cita en el centro de salud más cercano y va a pie; cuando la remiten lejos, sale en bus con tiempo.",
+        "como_se_mueve": "Hace las vueltas del barrio caminando y coge bus cuando necesita comprar telas o botones.",
+        "un_dia": "Lleva a los nietos al colegio, cose junto a la ventana hasta la tarde y entrega los arreglos antes de que oscurezca.",
+        "frase": "Pensión no tengo, pero la máquina todavía me da para lo mío.",
+        "datos_usados": [
+          "personas_por_hogar",
+          "estrato_predominante",
+          "pobreza_multidimensional",
+          "pob_menor_15"
+        ]
+      },
+      "2020": {
+        "nombre": "Gilma Cardona",
+        "edad": 84,
+        "sexo": "mujer",
+        "vive_con": "con su hermana menor, también viuda",
+        "de_que_vive": "Del arriendo del local donde tuvo su tienda de barrio y de lo que le mandan los hijos. No tiene pensión.",
+        "salud_cerca": "Tiene atención dentro de la comuna; un sobrino la lleva en taxi a los controles porque ya no aguanta trayectos largos a pie.",
+        "como_se_mueve": "Sale poco: da una vuelta corta por la cuadra del brazo de su hermana y para lo demás depende del taxi o de la familia.",
+        "un_dia": "Desayuna con su hermana, llama por teléfono a los hijos, recibe a las vecinas que pasan a saludar y se acuesta temprano.",
+        "frase": "Fui tendera toda la vida; todavía sé quién le debe a quién.",
+        "datos_usados": [
+          "equipamientos_salud",
+          "estrato_predominante",
+          "pob_65_mas",
+          "indice"
+        ]
+      },
+      "2030": {
+        "nombre": "Hernando Agudelo",
+        "edad": 72,
+        "sexo": "hombre",
+        "vive_con": "con su esposa",
+        "de_que_vive": "Sigue arreglando motos en el garaje de la casa, ya con menos clientes, y un hijo ayuda con los servicios. Fue mecánico independiente y no alcanzó a pensionarse.",
+        "salud_cerca": "Camina hasta el centro de salud de la comuna para los controles; a los exámenes va en metro.",
+        "como_se_mueve": "Por el barrio anda a pie y para salir usa el metro, que le queda cerca; la moto la vendió.",
+        "un_dia": "Abre el taller a media mañana, arregla lo que llegue, almuerza con su esposa y por la tarde conversa en el parque con otros señores de su edad.",
+        "frase": "Antes la cuadra era de muchachos; ahora los viejos somos mayoría.",
+        "datos_usados": [
+          "estaciones_metro",
+          "equipamientos_salud",
+          "indice",
+          "anio_cruce",
+          "pobreza_multidimensional"
+        ]
+      },
+      "2040": {
+        "nombre": "Inés Zapata",
+        "edad": 91,
+        "sexo": "mujer",
+        "vive_con": "en un hogar de cuidado para personas mayores de la comuna, donde comparte habitación con otra residente",
+        "de_que_vive": "De su pensión de maestra de primaria, con la que paga el hogar. Revisa las cuentas cada mes con un sobrino.",
+        "salud_cerca": "En el hogar la atiende personal de enfermería y, cuando tiene cita, la llevan en carro al centro de salud cercano.",
+        "como_se_mueve": "Dentro del hogar anda con caminador; afuera sale acompañada y en taxi, casi siempre a visitar a una amiga.",
+        "un_dia": "Lee el periódico en voz alta para otras residentes, corrige la ortografía de todo el que se deja y por la tarde espera la llamada de su sobrino.",
+        "frase": "Enseñé a leer a medio barrio; ahora me leen ellos a mí.",
+        "datos_usados": [
+          "equipamientos_asistencia_social",
+          "equipamientos_salud",
+          "pob_65_mas",
+          "indice"
+        ]
+      },
+      "2050": {
+        "nombre": "Johana Quintero",
+        "edad": 69,
+        "sexo": "mujer",
+        "vive_con": "sola, con un inquilino al que le arrienda una habitación",
+        "de_que_vive": "De una pensión pequeña como auxiliar contable y del arriendo de la habitación. Todavía lleva las cuentas de dos negocios del barrio.",
+        "salud_cerca": "Tiene el centro de salud a pocas cuadras y va caminando; pide sus citas ella misma y acompaña a una vecina mayor a las suyas.",
+        "como_se_mueve": "Usa el metro para casi todo y por el barrio camina; prefiere hacer las vueltas de día.",
+        "un_dia": "Camina temprano con un grupo de vecinas, cuadra las cuentas de los negocios que atiende y cena sola viendo las noticias.",
+        "frase": "En mi cuadra casi no quedan niños; somos pura gente de mi edad.",
+        "datos_usados": [
+          "indice",
+          "pob_menor_15",
+          "pob_65_mas",
+          "estaciones_metro",
+          "personas_por_hogar",
+          "estrato_predominante"
+        ]
+      }
+    },
+    "06": {
+      "2000": {
+        "nombre": "Lucila Arboleda",
+        "edad": 78,
+        "sexo": "mujer",
+        "vive_con": "con su hijo, la nuera y tres nietos",
+        "de_que_vive": "Cose arreglos de ropa para los vecinos y el resto lo pone su hijo. Fue modista toda la vida y no tiene pensión.",
+        "salud_cerca": "Va caminando al centro de salud más cercano, acompañada por una nieta; para un especialista le toca madrugar e ir en bus hasta el centro de la ciudad.",
+        "como_se_mueve": "En el barrio camina despacio y sin alejarse mucho de la casa; fuera de él solo sale en bus y con alguien de la familia.",
+        "un_dia": "Cose por la mañana junto a la ventana, recibe a los nietos cuando llegan de la escuela y por la tarde entrega los arreglos en una cuadra llena de niños jugando.",
+        "frase": "En esta cuadra hay más niños que sillas, y los viejos somos contados.",
+        "datos_usados": [
+          "estrato_predominante",
+          "pobreza_multidimensional",
+          "pob_menor_15",
+          "indice"
+        ]
+      },
+      "2010": {
+        "nombre": "Misael Zapata",
+        "edad": 67,
+        "sexo": "hombre",
+        "vive_con": "con su esposa y una nieta que están criando",
+        "de_que_vive": "Recibe una pensión pequeña después de trabajar como obrero en una fábrica de textiles. Su esposa vende almuerzos por encargo.",
+        "salud_cerca": "Para lo básico camina hasta el centro de salud más cercano; los controles con especialista son en otra zona de la ciudad y va en bus.",
+        "como_se_mueve": "Hace a pie las vueltas del barrio y toma bus para ir al centro; casi siempre sale solo y sin afán.",
+        "un_dia": "Lleva a la nieta al colegio, hace el mercado del día, ayuda a empacar los almuerzos y al final de la tarde conversa con otros jubilados cerca de la cancha.",
+        "frase": "La pensión es pequeña, pero llega cada mes y con eso nos organizamos.",
+        "datos_usados": [
+          "estrato_predominante",
+          "imcv",
+          "pob_65_mas",
+          "pob_menor_15"
+        ]
+      },
+      "2020": {
+        "nombre": "Noelia Cardona",
+        "edad": 84,
+        "sexo": "mujer",
+        "vive_con": "con una hija y un nieto adulto",
+        "de_que_vive": "Fue empleada de servicio doméstico y no tiene pensión. Vive de un auxilio para personas mayores y de lo que aporta la hija.",
+        "salud_cerca": "Uno de los centros de salud de la comuna le queda a pocas cuadras y la hija la acompaña; para exámenes más lejos van en taxi.",
+        "como_se_mueve": "Sale poco: camina con bastón hasta la tienda y la iglesia, y los trayectos largos los hace en taxi con el nieto.",
+        "un_dia": "Se levanta temprano, deja el almuerzo adelantado antes de que la hija salga a trabajar, riega las matas y pasa la tarde hablando por teléfono con sus otros hijos.",
+        "frase": "Trabajé toda la vida en casas ajenas; ahora por fin mando en la mía.",
+        "datos_usados": [
+          "pobreza_multidimensional",
+          "equipamientos_salud",
+          "personas_por_hogar",
+          "pob_65_mas"
+        ]
+      },
+      "2030": {
+        "nombre": "Octavio Múnera",
+        "edad": 71,
+        "sexo": "hombre",
+        "vive_con": "solo en el primer piso de su casa; el segundo lo arrienda a una pareja joven",
+        "de_que_vive": "Atiende una tienda pequeña en el garaje y cobra el arriendo del segundo piso. Fue conductor de bus y no alcanzó a pensionarse.",
+        "salud_cerca": "Va a pie a uno de los centros de salud de la comuna, a unas cuadras, y pide las citas con tiempo para dejar la tienda encargada.",
+        "como_se_mueve": "Camina por el barrio para surtir la tienda; cuando va al centro llega hasta una de las estaciones de la comuna y sigue en el sistema Metro.",
+        "un_dia": "Abre la tienda antes de las siete, atiende a vecinos que en su mayoría ya pasan de los sesenta, cierra un rato al mediodía y por la noche hace cuentas con el radio prendido.",
+        "frase": "Antes vendía dulces todo el día; ahora mis clientes tienen mi edad.",
+        "datos_usados": [
+          "estrato_predominante",
+          "indice",
+          "pob_menor_15",
+          "pob_65_mas",
+          "estaciones_metro",
+          "equipamientos_salud"
+        ]
+      },
+      "2040": {
+        "nombre": "Piedad Úsuga",
+        "edad": 90,
+        "sexo": "mujer",
+        "vive_con": "en un hogar para personas mayores de la comuna, donde comparte habitación con otra residente",
+        "de_que_vive": "Tiene una pensión modesta de sus años como auxiliar de enfermería. Con eso paga buena parte del hogar y un sobrino completa el resto.",
+        "salud_cerca": "El personal del hogar le coordina las citas y el centro de salud de la comuna queda cerca; el sobrino la lleva en carro cuando hay examen.",
+        "como_se_mueve": "Dentro del hogar anda con caminador; a la calle sale acompañada, en taxi o en el carro del sobrino.",
+        "un_dia": "Desayuna con las compañeras, revisa por costumbre que todas se tomen sus pastillas, hace los ejercicios de la mañana y espera la visita del sobrino los jueves.",
+        "frase": "Cuidé enfermos toda la vida; me costó aprender a dejarme cuidar.",
+        "datos_usados": [
+          "equipamientos_asistencia_social",
+          "equipamientos_salud",
+          "indice",
+          "pob_65_mas",
+          "anio_cruce"
+        ]
+      },
+      "2050": {
+        "nombre": "Robinson Agudelo",
+        "edad": 75,
+        "sexo": "hombre",
+        "vive_con": "con su compañera; la única hija vive en otro municipio",
+        "de_que_vive": "Fue técnico de refrigeración y no logró pensionarse. Vive de reparaciones por encargo, de unos ahorros y de lo que envía la hija.",
+        "salud_cerca": "Camina hasta el centro de salud de la comuna, donde casi todos los que esperan turno son de su generación; lleva los controles al día.",
+        "como_se_mueve": "Va a pie a los trabajos cercanos con su maletín de herramientas; para distancias largas usa una de las estaciones de la comuna.",
+        "un_dia": "Arregla una nevera por la mañana en casa de una vecina, almuerza con su compañera y por la tarde camina con un grupo de vecinos mayores junto a un parque donde ya se ven pocos niños.",
+        "frase": "Mientras haya neveras dañadas, yo sigo teniendo trabajo y motivo para salir.",
+        "datos_usados": [
+          "indice",
+          "pob_menor_15",
+          "pob_65_mas",
+          "pobreza_multidimensional",
+          "estaciones_metro"
+        ]
+      }
+    },
+    "07": {
+      "2000": {
+        "nombre": "Soledad Zuluaga",
+        "edad": 81,
+        "sexo": "mujer",
+        "vive_con": "con su hija, su yerno y cuatro nietos",
+        "de_que_vive": "Vive de lo que le dan sus hijos; lavó y planchó ropa ajena toda la vida. No tiene pensión.",
+        "salud_cerca": "Camina con una nieta hasta el centro de salud más cercano; para un especialista le toca madrugar e ir en bus hasta el centro de la ciudad.",
+        "como_se_mueve": "Dentro del barrio va a pie y despacio, casi siempre del brazo de un nieto; fuera del barrio, en bus y acompañada.",
+        "un_dia": "Madruga a hacer el desayuno de los nietos, los despacha para la escuela y pasa la tarde en la puerta viendo jugar a los niños de la cuadra.",
+        "frase": "En esta cuadra hay más niños que sillas para sentarlos.",
+        "datos_usados": [
+          "estrato_predominante",
+          "pobreza_multidimensional",
+          "pob_menor_15",
+          "pob_65_mas",
+          "indice"
+        ]
+      },
+      "2010": {
+        "nombre": "Tulio Cardona",
+        "edad": 67,
+        "sexo": "hombre",
+        "vive_con": "con su esposa y un hijo soltero",
+        "de_que_vive": "Atiende una tienda pequeña en el garaje de la casa. Fue conductor de bus sin prestaciones y no tiene pensión.",
+        "salud_cerca": "Va a pie al centro de salud más cercano para los controles; pide las citas temprano porque la fila es larga.",
+        "como_se_mueve": "Conoce las rutas de bus de memoria y las sigue usando para ir al centro a surtir la tienda; en el barrio anda a pie.",
+        "un_dia": "Abre la tienda a las seis, fía lo que puede a los vecinos, almuerza detrás del mostrador y cierra cuando ya no pasa nadie.",
+        "frase": "Manejé bus treinta años y pensión no hubo; por eso abrí la tienda.",
+        "datos_usados": [
+          "estrato_predominante",
+          "pobreza_multidimensional",
+          "imcv",
+          "indice"
+        ]
+      },
+      "2020": {
+        "nombre": "Virgelina Posada",
+        "edad": 84,
+        "sexo": "mujer",
+        "vive_con": "con su hermana menor, también viuda",
+        "de_que_vive": "Recibe una pensión pequeña por sus años como operaria de confección; con eso sostienen la casa las dos.",
+        "salud_cerca": "Tiene un centro de salud a pocas cuadras y va caminando con su hermana; los medicamentos se los reclama un sobrino.",
+        "como_se_mueve": "Sale poco y cerca; para ir lejos prefiere el bus que pasa por la esquina, porque la única estación de la comuna le queda retirada.",
+        "un_dia": "Riega las matas, cose arreglos para las vecinas más por gusto que por plata y en la tarde reza el rosario con su hermana.",
+        "frase": "Con mi pensión comemos las dos; no sobra, pero tampoco pedimos.",
+        "datos_usados": [
+          "equipamientos_salud",
+          "estaciones_metro",
+          "personas_por_hogar",
+          "estrato_predominante",
+          "pob_65_mas"
+        ]
+      },
+      "2030": {
+        "nombre": "Yolanda Giraldo",
+        "edad": 70,
+        "sexo": "mujer",
+        "vive_con": "con una estudiante a la que le arrienda una pieza",
+        "de_que_vive": "No tiene pensión: trabajó por días en casas de familia. Vive del arriendo de la pieza, de un auxilio para personas mayores y de lo que le manda un hijo.",
+        "salud_cerca": "Va a pie al centro de salud de la comuna para los controles y asiste a un grupo de actividad física para personas mayores cerca de la casa.",
+        "como_se_mueve": "Camina para casi todo en el barrio; para el resto de la ciudad toma un bus hasta la estación y de ahí sigue en el sistema.",
+        "un_dia": "Deja listo el desayuno de la inquilina, va al grupo de gimnasia, hace las vueltas del día y por la noche conversa por teléfono con el hijo.",
+        "frase": "La pieza arrendada es mi pensión, y de paso tengo con quién hablar.",
+        "datos_usados": [
+          "pobreza_multidimensional",
+          "equipamientos_salud",
+          "equipamientos_asistencia_social",
+          "estaciones_metro",
+          "personas_por_hogar",
+          "indice"
+        ]
+      },
+      "2040": {
+        "nombre": "Alirio Úsuga",
+        "edad": 89,
+        "sexo": "hombre",
+        "vive_con": "en un hogar de cuidado para personas mayores de la comuna, donde comparte cuarto con otro residente",
+        "de_que_vive": "No tiene pensión; fue zapatero con taller propio. Sus dos hijos pagan parte del hogar y recibe un auxilio para personas mayores.",
+        "salud_cerca": "En el hogar le controlan la presión y los medicamentos; para las citas con especialista lo acompaña una hija a un centro de salud de la comuna.",
+        "como_se_mueve": "Camina con bastón por los corredores y el patio; sale en taxi con la hija cuando hay cita o almuerzo familiar.",
+        "un_dia": "Se levanta temprano, les arregla los zapatos a los compañeros con las herramientas que conservó y por la tarde juega dominó.",
+        "frase": "Ya somos más los viejos que los niños; el barrio suena distinto.",
+        "datos_usados": [
+          "equipamientos_asistencia_social",
+          "pobreza_multidimensional",
+          "indice",
+          "anio_cruce",
+          "pob_65_mas",
+          "pob_menor_15"
+        ]
+      },
+      "2050": {
+        "nombre": "Bibiana Henao",
+        "edad": 75,
+        "sexo": "mujer",
+        "vive_con": "sola",
+        "de_que_vive": "Recibe una pensión pequeña después de años como auxiliar de enfermería; la completa cuidando por horas a una vecina mayor.",
+        "salud_cerca": "Tiene varios puntos de atención en la comuna y va a pie al más cercano; lleva ella misma sus controles y les ayuda a las vecinas a pedir citas.",
+        "como_se_mueve": "Camina a diario por el barrio; para ir lejos toma un bus hasta la estación, sin afán y fuera de las horas pico.",
+        "un_dia": "Desayuna sola, pasa la mañana acompañando a la vecina que cuida, almuerza con dos amigas de la cuadra y por la tarde habla por videollamada con su sobrina.",
+        "frase": "Cuidé enfermos toda la vida; ahora nos cuidamos entre las vecinas.",
+        "datos_usados": [
+          "personas_por_hogar",
+          "equipamientos_salud",
+          "estaciones_metro",
+          "indice",
+          "pob_65_mas",
+          "pob_menor_15"
+        ]
+      }
+    },
+    "08": {
+      "2000": {
+        "nombre": "Clementina Agudelo",
+        "edad": 78,
+        "sexo": "mujer",
+        "vive_con": "con su hija, su yerno y tres nietos en edad escolar",
+        "de_que_vive": "Lavó ropa ajena casi toda la vida y nunca cotizó, así que no tiene pensión. Vive de lo que aportan la hija y el yerno, y a cambio se encarga de la cocina y de los nietos.",
+        "salud_cerca": "Va caminando despacio al centro de salud más cercano, del brazo de una nieta porque hay escalas de por medio; para algo más serio baja en bus con la hija.",
+        "como_se_mueve": "A pie y con calma por la cuadra, que es empinada; para salir del barrio toma el bus, siempre acompañada.",
+        "un_dia": "Madruga a despachar a los nietos para la escuela, cocina para toda la casa y por la tarde se sienta en la puerta a ver jugar a los muchos niños de la cuadra.",
+        "frase": "Crié a mis hijos lavando ropa; ahora ayudo con los nietos.",
+        "datos_usados": [
+          "estrato_predominante",
+          "pobreza_multidimensional",
+          "pob_menor_15",
+          "indice",
+          "pct_area_amenaza_alta"
+        ]
+      },
+      "2010": {
+        "nombre": "Darío Montoya",
+        "edad": 67,
+        "sexo": "hombre",
+        "vive_con": "con su esposa",
+        "de_que_vive": "Fue oficial de construcción por contrato y sin aportes, de modo que no tiene pensión. Atiende una tienda pequeña en la sala de la casa y un hijo le ayuda con los servicios.",
+        "salud_cerca": "Camina hasta el centro de salud más cercano para los controles; cuando lo mandan a un especialista baja en bus y se le va toda la mañana.",
+        "como_se_mueve": "Camina la loma sin afán para surtir la tienda y usa el bus para ir al centro de la ciudad.",
+        "un_dia": "Abre la tienda temprano, fía con cuaderno a los vecinos de siempre, al mediodía lo releva la esposa y por la tarde revisa una gotera o un muro en alguna casa de la cuadra.",
+        "frase": "Levanté media loma con estas manos y sigo sin deberle a nadie.",
+        "datos_usados": [
+          "estrato_predominante",
+          "pobreza_multidimensional",
+          "imcv",
+          "pct_area_amenaza_alta",
+          "indice"
+        ]
+      },
+      "2020": {
+        "nombre": "Edelmira Castaño",
+        "edad": 85,
+        "sexo": "mujer",
+        "vive_con": "con su hermana menor",
+        "de_que_vive": "Fue operaria en un taller de confección y alcanzó a pensionarse. Recibe una pensión pequeña con la que sostiene la casa de las dos.",
+        "salud_cerca": "Uno de los centros de salud de la comuna le queda a pocas cuadras, pero la subida de regreso la cansa; va con la hermana y vuelven en taxi cuando alcanza la plata.",
+        "como_se_mueve": "Sale poco y siempre acompañada; para las vueltas lejos de la casa van hasta la estación más cercana y de ahí siguen en transporte público.",
+        "un_dia": "Riega las matas del balcón, le arregla el ruedo de un pantalón a alguna vecina por gusto, almuerza con la hermana y pasa la tarde pendiente de la calle desde la ventana.",
+        "frase": "La pensión es poca, pero es mía y la administro yo.",
+        "datos_usados": [
+          "equipamientos_salud",
+          "estaciones_metro",
+          "pct_area_amenaza_alta",
+          "personas_por_hogar",
+          "pob_65_mas"
+        ]
+      },
+      "2030": {
+        "nombre": "Fernando Quiceno",
+        "edad": 72,
+        "sexo": "hombre",
+        "vive_con": "solo, con un inquilino en la pieza de atrás",
+        "de_que_vive": "Manejó bus de servicio público con aportes salteados y no le alcanzó para pensión. Vive del arriendo de la pieza y de un auxilio para personas mayores.",
+        "salud_cerca": "Va al centro de salud de la comuna caminando de bajada y regresa en bus para no hacer la subida a pie.",
+        "como_se_mueve": "Baja a pie hasta la estación más cercana y de ahí se conecta con el resto de la ciudad; dentro del barrio camina y descansa en las esquinas.",
+        "un_dia": "Barre el frente de la casa, baja a hacer el mercado del día, conversa en la esquina con otros jubilados del volante y por la noche cuadra cuentas con el inquilino.",
+        "frase": "Manejé bus media vida; ahora prefiero que me lleven a mí.",
+        "datos_usados": [
+          "estaciones_metro",
+          "equipamientos_salud",
+          "personas_por_hogar",
+          "pobreza_multidimensional",
+          "pct_area_amenaza_alta",
+          "indice"
+        ]
+      },
+      "2040": {
+        "nombre": "Gloria Úsuga",
+        "edad": 66,
+        "sexo": "mujer",
+        "vive_con": "con un nieto que estudia y trabaja",
+        "de_que_vive": "Cuidó niños del barrio en su casa durante años, sin contrato ni pensión. Hoy le pagan por acompañar a dos vecinas mayores, y el nieto aporta para el mercado.",
+        "salud_cerca": "Va a pie al centro de salud de la comuna y conoce bien el camino, porque también lleva a las vecinas que cuida a sus citas.",
+        "como_se_mueve": "Camina por el barrio todo el día entre una casa y otra; para salir de la comuna usa el transporte público desde la estación más cercana.",
+        "un_dia": "Deja el almuerzo hecho para el nieto, pasa la mañana con una vecina y la tarde con la otra, y de regreso nota que en la cuadra hay más gente mayor en las puertas que niños en la calle.",
+        "frase": "Antes cuidaba niños; ahora cuido a los viejos de la cuadra.",
+        "datos_usados": [
+          "indice",
+          "pob_65_mas",
+          "pob_menor_15",
+          "anio_cruce",
+          "estrato_predominante"
+        ]
+      },
+      "2050": {
+        "nombre": "Humberto Cardona",
+        "edad": 89,
+        "sexo": "hombre",
+        "vive_con": "en un hogar de cuidado para personas mayores de la comuna",
+        "de_que_vive": "Fue zapatero con taller propio y nunca cotizó para pensión. Sus dos hijas pagan el hogar entre ambas y él recibe un auxilio para personas mayores que usa para sus gastos.",
+        "salud_cerca": "En el hogar le llevan el control de los medicamentos; para las citas lo acompaña una cuidadora al centro de salud de la comuna, que queda cerca.",
+        "como_se_mueve": "Camina con caminador por los pasillos y el patio del hogar; los domingos una hija lo recoge en carro y lo lleva a almorzar a la casa de ella.",
+        "un_dia": "Desayuna con los compañeros, les remienda una correa o una suela con las herramientas que le dejaron traer y por la tarde recibe la llamada del único bisnieto.",
+        "frase": "Aquí todavía arreglo zapatos; el que tiene oficio no se aburre.",
+        "datos_usados": [
+          "equipamientos_asistencia_social",
+          "equipamientos_salud",
+          "indice",
+          "pob_65_mas",
+          "pob_menor_15"
+        ]
+      }
+    },
+    "09": {
+      "2000": {
+        "nombre": "Inés Zuluaga",
+        "edad": 78,
+        "sexo": "mujer",
+        "vive_con": "con su hija, su yerno y tres nietos en edad escolar",
+        "de_que_vive": "Fue modista toda la vida y todavía hace arreglos de ropa para los vecinos. No tiene pensión; el resto lo ponen su hija y su yerno.",
+        "salud_cerca": "Va caminando despacio al centro de salud más cercano, casi siempre con la nieta mayor; para un especialista toma bus hacia el centro y pide que alguien la acompañe.",
+        "como_se_mueve": "A pie por la cuadra para la misa y las compras; en bus cuando tiene que ir al centro, siempre de día.",
+        "un_dia": "Cose en la máquina junto a la ventana mientras los nietos están en la escuela, y por la tarde les revisa las tareas antes de que salgan a jugar a la calle.",
+        "frase": "En esta cuadra hay más niños que puertas, y a todos les he cosido algo.",
+        "datos_usados": [
+          "pob_menor_15",
+          "indice",
+          "estrato_predominante",
+          "pobreza_multidimensional"
+        ]
+      },
+      "2010": {
+        "nombre": "Josefina Arboleda",
+        "edad": 71,
+        "sexo": "mujer",
+        "vive_con": "con su hermana menor, también soltera",
+        "de_que_vive": "Recibe una pensión pequeña tras treinta años como operaria en una fábrica textil. Entre ella y la hermana pagan los servicios y el mercado.",
+        "salud_cerca": "Pide las citas por teléfono y va en bus al centro de atención que le asignan; los controles de rutina los resuelve en el centro de salud más cercano.",
+        "como_se_mueve": "En bus para casi todo, porque conoce bien las rutas hacia el centro; dentro del barrio camina con la hermana.",
+        "un_dia": "Madruga a hacer las vueltas del banco y el mercado con su hermana, y en la tarde se reúne con antiguas compañeras de la fábrica a tejer y a ponerse al día.",
+        "frase": "Treinta años en la fábrica me dejaron una pensión pequeña y buenas amigas.",
+        "datos_usados": [
+          "estrato_predominante",
+          "imcv",
+          "pob_65_mas",
+          "indice"
+        ]
+      },
+      "2020": {
+        "nombre": "Libardo Montoya",
+        "edad": 84,
+        "sexo": "hombre",
+        "vive_con": "con su esposa y un inquilino al que le arriendan una pieza",
+        "de_que_vive": "Fue conductor de bus urbano y nunca completó lo necesario para pensionarse. Vive del arriendo de la pieza, de un auxilio para personas mayores y de lo que le manda un hijo.",
+        "salud_cerca": "Tiene un centro de salud de la comuna a pocas cuadras y va caminando con su esposa; para exámenes más complejos el hijo lo lleva en tranvía hasta el centro.",
+        "como_se_mueve": "Camina distancias cortas con bastón y con pausas; para trayectos largos usa el tranvía, que le queda cerca, casi siempre acompañado.",
+        "un_dia": "Se sienta en la puerta a saludar a quien pasa, acompaña a su esposa a la tienda y por la tarde oye radio mientras espera la llamada del hijo.",
+        "frase": "Manejé bus cuarenta años; ahora me llevan a mí y no me quejo.",
+        "datos_usados": [
+          "estaciones_metro",
+          "equipamientos_salud",
+          "pobreza_multidimensional",
+          "personas_por_hogar"
+        ]
+      },
+      "2030": {
+        "nombre": "Marleny Cardona",
+        "edad": 67,
+        "sexo": "mujer",
+        "vive_con": "con una nieta que estudia en la universidad",
+        "de_que_vive": "Atiende una papelería pequeña en la sala de su casa. Fue vendedora en un almacén del centro y no alcanzó a pensionarse.",
+        "salud_cerca": "El centro de salud de la comuna le queda a pocas cuadras y va sola a pie; las citas las pide la nieta por el celular.",
+        "como_se_mueve": "Camina por el barrio y toma el tranvía para ir a surtir la papelería al centro; vuelve con las cajas en un carrito de mercado.",
+        "un_dia": "Abre la papelería temprano, vende menos cuadernos que antes y saca más fotocopias y trámites para vecinos de su edad, hasta que la nieta llega de clase.",
+        "frase": "Pensión no me salió, pero la papelería todavía me necesita abierta.",
+        "datos_usados": [
+          "indice",
+          "anio_cruce",
+          "pob_menor_15",
+          "estaciones_metro",
+          "pobreza_multidimensional"
+        ]
+      },
+      "2040": {
+        "nombre": "Nubia Restrepo",
+        "edad": 89,
+        "sexo": "mujer",
+        "vive_con": "en un hogar de cuidado para personas mayores de la comuna, en una habitación compartida",
+        "de_que_vive": "Vive de su pensión de maestra de primaria, que cubre casi toda la mensualidad del hogar. Un sobrino completa lo que falta.",
+        "salud_cerca": "El personal del hogar le lleva los controles básicos; para las citas, una cuidadora la acompaña al centro de salud de la comuna, que queda cerca.",
+        "como_se_mueve": "Dentro del hogar anda con caminador; fuera sale poco, en taxi con el sobrino o en silla de ruedas con una cuidadora para trayectos cortos.",
+        "un_dia": "Después del desayuno lee en voz alta para otras residentes, recibe la visita del sobrino a media tarde y se acuesta temprano.",
+        "frase": "Enseñé a leer a medio barrio; ahora algunos alumnos son mis vecinos de cuarto.",
+        "datos_usados": [
+          "equipamientos_asistencia_social",
+          "pob_65_mas",
+          "indice",
+          "estrato_predominante"
+        ]
+      },
+      "2050": {
+        "nombre": "Omar Echavarría",
+        "edad": 76,
+        "sexo": "hombre",
+        "vive_con": "solo, en un apartamento pequeño; su única hija vive en otra ciudad",
+        "de_que_vive": "Recibe una pensión modesta después de trabajar como técnico electricista en una empresa de mantenimiento. A veces hace arreglos pequeños a vecinos para redondear el mes.",
+        "salud_cerca": "Va caminando al centro de salud de la comuna para los controles y allá reclama los medicamentos; cuando hay fila larga, ya conoce a casi todos los que esperan.",
+        "como_se_mueve": "A pie para las vueltas del barrio y en tranvía cuando va al centro; evita las horas de más gente y nunca tuvo carro.",
+        "un_dia": "Desayuna con las noticias, revisa la instalación eléctrica de algún vecino que se lo pide y en la tarde juega dominó con otros jubilados en la tienda de la esquina.",
+        "frase": "Vivo solo, pero no aislado: en el edificio casi todos somos de mi edad.",
+        "datos_usados": [
+          "personas_por_hogar",
+          "indice",
+          "pob_menor_15",
+          "equipamientos_salud",
+          "estaciones_metro"
+        ]
+      }
+    },
+    "10": {
+      "2000": {
+        "nombre": "Pastora Echeverri",
+        "edad": 78,
+        "sexo": "mujer",
+        "vive_con": "con su hija viuda y un nieto adolescente",
+        "de_que_vive": "Fue modista en un taller de confección y nunca cotizó para pensión. Hoy cose arreglos por encargo en la casa y su hija cubre el resto de los gastos.",
+        "salud_cerca": "Va a pie al centro de salud más cercano, acompañada por su hija; madruga para alcanzar turno.",
+        "como_se_mueve": "Camina por las cuadras cercanas para entregar sus costuras y toma bus cuando tiene que ir más lejos.",
+        "un_dia": "Cose junto a la ventana toda la mañana, entrega los arreglos a las vecinas por la tarde y espera al nieto que llega del colegio.",
+        "frase": "Con la aguja todavía me defiendo, aunque ya los ojos me cobran.",
+        "datos_usados": [
+          "estrato_predominante",
+          "pobreza_multidimensional",
+          "pob_menor_15",
+          "indice"
+        ]
+      },
+      "2010": {
+        "nombre": "Rigoberto Zuluaga",
+        "edad": 69,
+        "sexo": "hombre",
+        "vive_con": "con su esposa, en un apartamento alquilado",
+        "de_que_vive": "Fue tipógrafo en una imprenta casi toda su vida laboral y recibe una pensión pequeña. La completa haciendo tarjetas y volantes por encargo.",
+        "salud_cerca": "Camina con su esposa hasta el centro de salud más cercano; dice que la demora está en la fila, no en el camino.",
+        "como_se_mueve": "Va a pie para casi todo; toma bus para visitar a los hijos, que viven en otras comunas.",
+        "un_dia": "Sale temprano a comprar el periódico, trabaja un par de horas en los encargos de impresión, almuerza con su esposa y por la tarde conversa con otros jubilados en una banca.",
+        "frase": "Aquí cada vez veo más canas y menos uniformes de colegio.",
+        "datos_usados": [
+          "estrato_predominante",
+          "imcv",
+          "personas_por_hogar",
+          "indice",
+          "pob_65_mas"
+        ]
+      },
+      "2020": {
+        "nombre": "Soledad Arbeláez",
+        "edad": 84,
+        "sexo": "mujer",
+        "vive_con": "sola, en un apartamento pequeño de un edificio antiguo",
+        "de_que_vive": "Fue secretaria de una notaría y vive de su pensión. Una sobrina le ayuda con las vueltas del banco.",
+        "salud_cerca": "Tiene varios centros de atención cerca de su edificio; va caminando despacio con bastón, o en taxi si la cita es muy temprano.",
+        "como_se_mueve": "Sale poco y a distancias cortas; para ir más lejos usa el metro con su sobrina, porque la estación le queda cerca.",
+        "un_dia": "Riega las matas del balcón, baja a comprar lo del día, conversa un rato con el portero y por la tarde llama por teléfono a sus amigas.",
+        "frase": "Vivir sola no es estar sola; aquí todo el mundo me conoce.",
+        "datos_usados": [
+          "personas_por_hogar",
+          "equipamientos_salud",
+          "estaciones_metro",
+          "indice",
+          "anio_cruce"
+        ]
+      },
+      "2030": {
+        "nombre": "Tulio Cardona",
+        "edad": 72,
+        "sexo": "hombre",
+        "vive_con": "solo, en una pieza alquilada de una casa que comparte con otros inquilinos",
+        "de_que_vive": "Es relojero y sigue atendiendo un puesto pequeño de reparación. No tiene pensión; recibe un auxilio para personas mayores que no le alcanza para dejar de trabajar.",
+        "salud_cerca": "Va a pie al centro de salud de la comuna, que le queda cerca del puesto; pide las citas para la hora del almuerzo y así no cierra.",
+        "como_se_mueve": "Camina de la pieza al puesto y usa el tranvía o el metro cuando va a comprar repuestos; los domingos casi no sale.",
+        "un_dia": "Abre el puesto temprano, arregla relojes y cambia pilas hasta media tarde, almuerza un menú del día y vuelve a la pieza antes de que oscurezca.",
+        "frase": "Mientras haya relojes dañados, yo tengo con qué pagar la pieza.",
+        "datos_usados": [
+          "pobreza_multidimensional",
+          "estrato_predominante",
+          "estaciones_metro",
+          "personas_por_hogar",
+          "pob_65_mas"
+        ]
+      },
+      "2040": {
+        "nombre": "Victoria Ospina",
+        "edad": 90,
+        "sexo": "mujer",
+        "vive_con": "en un hogar de cuidado para personas mayores, donde comparte habitación con otra residente",
+        "de_que_vive": "Fue profesora de primaria y vive de su pensión, con la que paga el hogar; un hijo le ayuda con lo que falta.",
+        "salud_cerca": "La atiende el personal del hogar y, para las citas con especialista, hay consultorios a poca distancia; la llevan en silla de ruedas o en taxi.",
+        "como_se_mueve": "Dentro del hogar anda con caminador; afuera sale siempre acompañada y solo a trayectos cortos por las cuadras cercanas.",
+        "un_dia": "Desayuna con sus compañeras, lee en voz alta para las que ya no ven bien, recibe la visita de su hijo y se asoma a la calle, donde ve pasar más bastones que coches de bebé.",
+        "frase": "Enseñé a leer a medio barrio y ahora les leo a mis compañeras.",
+        "datos_usados": [
+          "equipamientos_asistencia_social",
+          "equipamientos_salud",
+          "indice",
+          "pob_menor_15",
+          "pob_65_mas"
+        ]
+      },
+      "2050": {
+        "nombre": "Yesid Quintero",
+        "edad": 67,
+        "sexo": "hombre",
+        "vive_con": "con su hermana mayor, en el apartamento que era de la mamá",
+        "de_que_vive": "Fue cocinero de restaurante y no completó lo necesario para pensionarse. Vive de preparar almuerzos por encargo para vecinos mayores, de unos ahorros y de lo que aporta su hermana, que sí tiene pensión.",
+        "salud_cerca": "Tiene atención a pocas cuadras y va caminando; también acompaña a su hermana a los controles.",
+        "como_se_mueve": "A pie para repartir los almuerzos en los edificios cercanos, y en metro o tranvía para ir a mercar o visitar amigos.",
+        "un_dia": "Madruga a cocinar, reparte los almuerzos antes del mediodía, come con su hermana y por la tarde hace las compras para el día siguiente.",
+        "frase": "En mi edificio somos casi todos viejos; yo todavía soy de los jóvenes.",
+        "datos_usados": [
+          "personas_por_hogar",
+          "estrato_predominante",
+          "indice",
+          "pob_menor_15",
+          "estaciones_metro",
+          "equipamientos_salud"
+        ]
+      }
+    },
+    "11": {
+      "2000": {
+        "nombre": "Abelardo Jaramillo",
+        "edad": 78,
+        "sexo": "hombre",
+        "vive_con": "con su esposa y una hija soltera que trabaja",
+        "de_que_vive": "Vive de su pensión de empleado bancario, oficio que ejerció más de treinta años. La hija ayuda con los gastos de la casa.",
+        "salud_cerca": "Lo atienden por su afiliación de pensionado en un consultorio a pocas cuadras; va a pie con su esposa y, si es algo mayor, la hija los lleva en carro.",
+        "como_se_mueve": "Camina por el barrio para las vueltas diarias y toma bus cuando tiene que ir al centro; de noche ya no sale si no lo llevan.",
+        "un_dia": "Madruga a leer el periódico, acompaña a su esposa a la tienda, revisa las cuentas de la casa con la misma letra ordenada del banco y por la tarde conversa con otros jubilados en el parque.",
+        "frase": "En esta cuadra todavía hay niños, pero ya somos muchos los viejos.",
+        "datos_usados": [
+          "estrato_predominante",
+          "pobreza_multidimensional",
+          "indice",
+          "pob_65_mas",
+          "pob_menor_15"
+        ]
+      },
+      "2010": {
+        "nombre": "Blanca Inés Mejía",
+        "edad": 84,
+        "sexo": "mujer",
+        "vive_con": "con su hermana menor, también viuda",
+        "de_que_vive": "Fue modista con taller en la casa y nunca cotizó. Vive de la pensión que le dejó su esposo y del arriendo de un local pequeño.",
+        "salud_cerca": "Tiene un médico de confianza cerca de la casa; una sobrina le pide las citas y va en taxi con su hermana.",
+        "como_se_mueve": "Camina despacio y del brazo de su hermana hasta la iglesia y la tienda; para cualquier otra cosa pide un taxi por teléfono.",
+        "un_dia": "Riega las matas, le arregla un ruedo a alguna vecina por gusto más que por plata, almuerza con su hermana y pasa la tarde en el balcón saludando a gente que conoce hace cincuenta años.",
+        "frase": "Mi hermana y yo nos cuidamos; entre las dos hacemos una persona completa.",
+        "datos_usados": [
+          "estrato_predominante",
+          "pobreza_multidimensional",
+          "indice",
+          "anio_cruce"
+        ]
+      },
+      "2020": {
+        "nombre": "Consuelo Echeverri",
+        "edad": 67,
+        "sexo": "mujer",
+        "vive_con": "sola, en un apartamento pequeño encima de su negocio",
+        "de_que_vive": "Sigue atendiendo la papelería que montó hace décadas. Cotizó poco y no tiene pensión; vive de lo que deja el negocio.",
+        "salud_cerca": "Paga su afiliación como independiente y tiene varios centros de atención cerca; a las citas va caminando y cierra el local un rato.",
+        "como_se_mueve": "Hace casi todo a pie dentro del barrio y toma el metro cuando va al centro a surtir la papelería.",
+        "un_dia": "Abre temprano, vende menos cuadernos que antes y saca más fotocopias y trámites para vecinos mayores, cierra a las seis y se queda un rato largo hablando por teléfono con su hermano.",
+        "frase": "No me he pensionado ni creo que me pensione; la papelería es mi pensión.",
+        "datos_usados": [
+          "equipamientos_salud",
+          "estaciones_metro",
+          "personas_por_hogar",
+          "indice",
+          "pob_menor_15"
+        ]
+      },
+      "2030": {
+        "nombre": "Darío Ospina",
+        "edad": 90,
+        "sexo": "hombre",
+        "vive_con": "en un hogar de cuidado privado de la comuna, con otros once residentes",
+        "de_que_vive": "Tiene pensión de profesor universitario y sus dos hijos completan la mensualidad del hogar. Él mismo decidió mudarse cuando enviudó.",
+        "salud_cerca": "El hogar tiene enfermería permanente; para los especialistas hay un centro de atención cerca y va en taxi con una auxiliar.",
+        "como_se_mueve": "Usa caminador dentro del hogar y sale en silla de ruedas al parque con una auxiliar; casi no va más allá del barrio.",
+        "un_dia": "Desayuna tarde, lee en voz alta para dos compañeros que ya no ven bien, discute las noticias con quien se deje y espera la videollamada de la nieta por la noche.",
+        "frase": "Aquí me cuidan bien, pero lo paga mi pensión, no la ciudad.",
+        "datos_usados": [
+          "equipamientos_asistencia_social",
+          "equipamientos_salud",
+          "estrato_predominante",
+          "pob_65_mas",
+          "indice"
+        ]
+      },
+      "2040": {
+        "nombre": "Elizabeth Cardona",
+        "edad": 72,
+        "sexo": "mujer",
+        "vive_con": "con una inquilina a la que le arrienda una habitación de su apartamento",
+        "de_que_vive": "Fue agente de viajes independiente y no alcanzó a pensionarse. Vive del arriendo de la habitación, de unos ahorros y de los paseos que todavía organiza para grupos de vecinos mayores.",
+        "salud_cerca": "Sigue afiliada como independiente; la atención le queda cerca y va caminando, aunque dice que las salas de espera están cada vez más llenas de gente de su edad.",
+        "como_se_mueve": "Camina mucho por el barrio y usa el metro para el resto de la ciudad; para los paseos de sus grupos contrata una buseta.",
+        "un_dia": "Cuadra por teléfono el paseo del mes, almuerza con la inquilina cuando coinciden, cobra cuotas puerta a puerta entre sus clientas y termina el día haciendo cuentas en un cuaderno.",
+        "frase": "Sin pensión, la habitación que arriendo es la que me sostiene.",
+        "datos_usados": [
+          "personas_por_hogar",
+          "estaciones_metro",
+          "equipamientos_salud",
+          "pob_65_mas",
+          "indice"
+        ]
+      },
+      "2050": {
+        "nombre": "Fabiola Henao",
+        "edad": 81,
+        "sexo": "mujer",
+        "vive_con": "con su esposo, los dos solos desde que los hijos se fueron",
+        "de_que_vive": "Vive de su pensión de enfermera y de la pensión de su esposo. No les sobra, pero no dependen de los hijos.",
+        "salud_cerca": "Tiene la atención cerca y va a pie con su esposo; como fue enfermera, sabe qué preguntar y no se deja despachar rápido.",
+        "como_se_mueve": "Camina a diario por el barrio con su esposo, usa el metro de día y pide taxi si tiene que salir de noche.",
+        "un_dia": "Le toma la presión a su esposo y a dos vecinas que se lo piden, sale a caminar antes del sol fuerte, cocina para dos y por la tarde va a la reunión del edificio, donde casi todos pasan de los setenta.",
+        "frase": "En mi edificio hay un solo niño y todos sabemos cómo se llama.",
+        "datos_usados": [
+          "indice",
+          "pob_menor_15",
+          "pob_65_mas",
+          "imcv",
+          "pobreza_multidimensional",
+          "estaciones_metro"
+        ]
+      }
+    },
+    "12": {
+      "2000": {
+        "nombre": "Gabriela Zuluaga",
+        "edad": 78,
+        "sexo": "mujer",
+        "vive_con": "con su hija soltera, que trabaja en una oficina",
+        "de_que_vive": "Vive de la pensión que le dejó su esposo y del sueldo de la hija. Fue modista en su propia casa y nunca cotizó para una pensión propia.",
+        "salud_cerca": "Tiene atención médica como viuda de pensionado; va a las citas en taxi con su hija y los remedios los compra en la droguería de la cuadra.",
+        "como_se_mueve": "Camina hasta la iglesia y la tienda; para ir al centro toma el bus acompañada de su hija.",
+        "un_dia": "Madruga a misa, arregla algún dobladillo para una vecina y por la tarde se sienta en la puerta a ver salir a los niños del colegio.",
+        "frase": "Yo cosí para media cuadra; ahora coso para mis nietos, cuando vienen.",
+        "datos_usados": [
+          "estrato_predominante",
+          "pobreza_multidimensional",
+          "indice",
+          "pob_menor_15"
+        ]
+      },
+      "2010": {
+        "nombre": "Hernando Giraldo",
+        "edad": 67,
+        "sexo": "hombre",
+        "vive_con": "con su esposa",
+        "de_que_vive": "Recibe su pensión después de trabajar toda la vida como cajero y luego jefe de oficina en un banco. Con eso y unos ahorros viven los dos sin apuros.",
+        "salud_cerca": "Pide las citas por teléfono y va en su carro o en bus al consultorio que le asignan; los controles los lleva anotados en una libreta.",
+        "como_se_mueve": "Maneja su carro cada vez menos; para las vueltas del barrio prefiere caminar y para ir al centro toma el bus.",
+        "un_dia": "Lee el periódico temprano, acompaña a su esposa al mercado, lleva las cuentas de la casa y al final de la tarde juega dominó con otros pensionados del barrio.",
+        "frase": "Media vida contando plata ajena me enseñó a cuidar la propia.",
+        "datos_usados": [
+          "estrato_predominante",
+          "imcv",
+          "indice",
+          "pob_65_mas"
+        ]
+      },
+      "2020": {
+        "nombre": "Inés Arboleda",
+        "edad": 84,
+        "sexo": "mujer",
+        "vive_con": "sola; una sobrina la visita varias veces por semana",
+        "de_que_vive": "Vive de su pensión de maestra de primaria. El apartamento es propio y eso le alcanza para sus gastos.",
+        "salud_cerca": "Uno de los centros de salud de la comuna le queda a pocas cuadras; va caminando con su bastón y pide las citas por teléfono.",
+        "como_se_mueve": "Camina despacio por la cuadra; para ir más lejos toma taxi o va con su sobrina hasta la estación de metro de la comuna.",
+        "un_dia": "Riega las matas, llama a dos antiguas compañeras de la escuela, almuerza lo que dejó preparado y por la tarde conversa en la acera con las vecinas, casi todas de su edad.",
+        "frase": "Vivo sola, pero no estoy sola: en esta cuadra todos nos conocemos.",
+        "datos_usados": [
+          "personas_por_hogar",
+          "indice",
+          "equipamientos_salud",
+          "estaciones_metro"
+        ]
+      },
+      "2030": {
+        "nombre": "Jairo Montoya",
+        "edad": 72,
+        "sexo": "hombre",
+        "vive_con": "con un inquilino, un estudiante universitario al que le arrienda una pieza",
+        "de_que_vive": "No tiene pensión: tuvo una ferretería y cotizó muy pocos años. Vive del arriendo de la pieza y del local donde funcionaba el negocio, y de lo que le dejó la venta del surtido.",
+        "salud_cerca": "Va al centro de salud de la comuna, que le queda a unas cuadras; llega a pie y solo pide compañía cuando le toca un examen largo.",
+        "como_se_mueve": "Hace casi todo caminando; para salir del barrio toma el metro en la estación de la comuna o un bus.",
+        "un_dia": "Abre temprano, cobra o arregla algo del local arrendado, almuerza en un restaurante de la cuadra donde ya casi todos los clientes son mayores y por la noche comenta las noticias con el inquilino.",
+        "frase": "No tengo pensión, pero tengo casa, y la casa trabaja por mí.",
+        "datos_usados": [
+          "estrato_predominante",
+          "personas_por_hogar",
+          "indice",
+          "pob_menor_15"
+        ]
+      },
+      "2040": {
+        "nombre": "Ligia Cardona",
+        "edad": 89,
+        "sexo": "mujer",
+        "vive_con": "en un hogar de cuidado para personas mayores de la misma comuna",
+        "de_que_vive": "Paga el hogar con su pensión de secretaria de una empresa textil y con el arriendo de su apartamento, que le administra un sobrino.",
+        "salud_cerca": "En el hogar hay enfermería para lo de todos los días; a las citas con especialista la lleva el sobrino al centro de salud de la comuna.",
+        "como_se_mueve": "Sale poco: camina con caminador y acompañada hasta el parque cercano, y para trayectos más largos va en el carro de su sobrino.",
+        "un_dia": "Desayuna con las compañeras de mesa, hace los ejercicios de la mañana, dicta a una cuidadora las cartas que todavía le gusta mandar y espera la visita del domingo.",
+        "frase": "Aquí escogí venir yo; nadie me trajo.",
+        "datos_usados": [
+          "equipamientos_asistencia_social",
+          "pob_65_mas",
+          "indice",
+          "personas_por_hogar"
+        ]
+      },
+      "2050": {
+        "nombre": "Mauricio Ospina",
+        "edad": 68,
+        "sexo": "hombre",
+        "vive_con": "con su hermana mayor, que es pensionada",
+        "de_que_vive": "No tiene pensión: fue diseñador gráfico independiente y cotizó de forma irregular. Sigue haciendo trabajos por encargo y comparte los gastos con su hermana.",
+        "salud_cerca": "El centro de salud de la comuna le queda a una distancia que hace a pie; va por lo suyo y también acompaña a su hermana a los controles.",
+        "como_se_mueve": "Camina hasta la estación de metro de la comuna para ir a ver clientes; dentro del barrio hace las vueltas a pie.",
+        "un_dia": "Trabaja en el computador por la mañana, almuerza con su hermana, sale a caminar por una cuadra donde casi todos los vecinos son mayores y rara vez se ve un niño, y por la noche termina algún encargo.",
+        "frase": "Sigo trabajando porque me toca, pero también porque me gusta.",
+        "datos_usados": [
+          "indice",
+          "pob_menor_15",
+          "pob_65_mas",
+          "estaciones_metro",
+          "personas_por_hogar"
+        ]
+      }
+    },
+    "13": {
+      "2000": {
+        "nombre": "Natividad Cardona",
+        "edad": 78,
+        "sexo": "mujer",
+        "vive_con": "con su hija, su yerno y cuatro nietos",
+        "de_que_vive": "Lavó y planchó ropa ajena durante décadas y no tiene pensión. Vive de lo que aportan su hija y su yerno, y vende helados caseros desde la ventana.",
+        "salud_cerca": "Va al centro de salud más cercano cuando la hija puede acompañarla; madruga para pedir turno y lo del día a día lo resuelve con remedios caseros.",
+        "como_se_mueve": "Dentro del barrio camina despacio y descansa en las escalas; para ir al centro de la ciudad baja en bus con algún nieto.",
+        "un_dia": "Se levanta antes que todos, deja el almuerzo hecho, atiende la ventana de los helados y por la tarde cuida a los nietos mientras la hija llega del trabajo.",
+        "frase": "Aquí lo que sobra son niños; viejas como yo somos contadas.",
+        "datos_usados": [
+          "estrato_predominante",
+          "pob_menor_15",
+          "pob_65_mas",
+          "indice",
+          "pct_area_amenaza_alta"
+        ]
+      },
+      "2010": {
+        "nombre": "Octavio Zapata",
+        "edad": 67,
+        "sexo": "hombre",
+        "vive_con": "con su esposa y un hijo soltero",
+        "de_que_vive": "Fue oficial de construcción, casi siempre sin contrato, y no alcanzó a pensionarse. Atiende una tienda pequeña en el garaje de la casa que él mismo levantó.",
+        "salud_cerca": "Camina hasta el centro de salud más cercano para pedir cita; si lo mandan a un especialista, le toca coger bus hasta otro lado de la ciudad y perder la mañana.",
+        "como_se_mueve": "Camina la cuadra y las lomas cercanas para surtir la tienda; a lo que queda lejos va en bus.",
+        "un_dia": "Abre la tienda temprano, fía lo necesario a los vecinos, almuerza detrás del mostrador y cierra cuando ya no pasa nadie.",
+        "frase": "Yo levanté media cuadra con estas manos y no me quedó pensión.",
+        "datos_usados": [
+          "estrato_predominante",
+          "pobreza_multidimensional",
+          "imcv",
+          "pct_area_amenaza_alta"
+        ]
+      },
+      "2020": {
+        "nombre": "Pastora Úsuga",
+        "edad": 84,
+        "sexo": "mujer",
+        "vive_con": "con su hermana menor, también viuda",
+        "de_que_vive": "Fue operaria de confección en una fábrica y recibe una pensión pequeña. Con eso y lo que la hermana gana arreglando ropa sostienen la casa.",
+        "salud_cerca": "Tiene un centro de salud en la comuna y va en taxi con la hermana; los exámenes más complejos se los hacen en otra zona y ahí la acompaña un sobrino.",
+        "como_se_mueve": "Sale poco: la cuadra, la iglesia y la tienda. Para ir al centro de la ciudad, un sobrino la lleva hasta la estación del metro y de ahí sigue sentada.",
+        "un_dia": "Riega las matas, oye radio mientras la hermana cose, almuerzan juntas y por la tarde se sienta en la puerta a conversar con las vecinas.",
+        "frase": "La pensión es poquita, pero es mía y llega cumplida.",
+        "datos_usados": [
+          "personas_por_hogar",
+          "equipamientos_salud",
+          "estaciones_metro",
+          "pob_65_mas",
+          "indice"
+        ]
+      },
+      "2030": {
+        "nombre": "Rubiela Montoya",
+        "edad": 71,
+        "sexo": "mujer",
+        "vive_con": "sola en el primer piso; arrienda el segundo a una pareja joven",
+        "de_que_vive": "Fue cocinera en restaurantes y no cotizó lo suficiente para pensionarse. Vive del arriendo del segundo piso, de almuerzos por encargo y de un auxilio para personas mayores.",
+        "salud_cerca": "Va caminando al centro de salud de la comuna para los controles; cuando la remiten lejos, toma el metro y le pide a una vecina que la acompañe.",
+        "como_se_mueve": "Sube y baja las escalas de su cuadra con calma, con el mercado repartido en dos viajes; para salir de la comuna usa el cable y el metro.",
+        "un_dia": "Cocina desde temprano los almuerzos encargados, los entrega a pie por las cuadras vecinas y por la tarde va a una actividad para personas mayores en un centro de asistencia social de la comuna.",
+        "frase": "Ya casi somos tantos viejos como niños en esta cuadra.",
+        "datos_usados": [
+          "estrato_predominante",
+          "pct_area_amenaza_alta",
+          "estaciones_metro",
+          "equipamientos_asistencia_social",
+          "indice"
+        ]
+      },
+      "2040": {
+        "nombre": "Silvio Agudelo",
+        "edad": 90,
+        "sexo": "hombre",
+        "vive_con": "con una nieta adulta que se encarga de cuidarlo",
+        "de_que_vive": "Manejó bus urbano toda la vida y logró una pensión pequeña. Con ella aporta a los gastos de la casa que comparte con la nieta.",
+        "salud_cerca": "Ya no va solo: la nieta lo lleva en taxi al centro de salud de la comuna, que le queda a pocas cuadras pero cuesta arriba.",
+        "como_se_mueve": "Camina con bastón hasta la esquina y de vuelta; las lomas ya no las sube a pie, y a otras partes de la ciudad sale muy de vez en cuando, en carro.",
+        "un_dia": "Desayuna despacio, se sienta en el balcón a mirar una cuadra donde ya hay más vecinos mayores que niños, duerme la siesta y por la tarde juega dominó con un vecino de su edad.",
+        "frase": "Conozco cada ruta de esta ciudad, y hoy la esquina me queda lejos.",
+        "datos_usados": [
+          "pob_65_mas",
+          "pob_menor_15",
+          "indice",
+          "anio_cruce",
+          "pct_area_amenaza_alta",
+          "equipamientos_salud"
+        ]
+      },
+      "2050": {
+        "nombre": "Tatiana Mosquera",
+        "edad": 73,
+        "sexo": "mujer",
+        "vive_con": "con su esposo",
+        "de_que_vive": "Fue peluquera con salón en la sala de su casa; cotizó de forma intermitente y no tiene pensión. Vive de la pensión pequeña de su esposo, que fue vigilante, y todavía atiende a algunas clientas.",
+        "salud_cerca": "Tiene centro de salud en la comuna y va caminando con su esposo; para citas en otra zona de la ciudad usan el metro.",
+        "como_se_mueve": "Camina a diario por el barrio, aunque las lomas la obligan a parar a tomar aire; para ir más lejos toma el cable o el metro.",
+        "un_dia": "Atiende en la mañana a dos clientas de toda la vida, almuerza con su esposo y por la tarde camina con otras vecinas mayores, que ahora son mayoría en la cuadra.",
+        "frase": "Mis clientas envejecieron conmigo; ya casi no corto pelo de niños.",
+        "datos_usados": [
+          "indice",
+          "pob_65_mas",
+          "pob_menor_15",
+          "personas_por_hogar",
+          "estaciones_metro",
+          "pct_area_amenaza_alta"
+        ]
+      }
+    },
+    "14": {
+      "2000": {
+        "nombre": "Virgelina Arango",
+        "edad": 84,
+        "sexo": "mujer",
+        "vive_con": "con su hija soltera y una empleada que la acompaña entre semana",
+        "de_que_vive": "De la pensión que le quedó de su esposo y del arriendo de un local. Fue modista con taller propio y nunca cotizó para una pensión suya.",
+        "salud_cerca": "Tiene un médico particular de toda la vida a pocos minutos en carro; la hija la lleva y la espera.",
+        "como_se_mueve": "Casi siempre en el carro de la hija o en taxi; por la cuadra camina despacio, del brazo de alguien.",
+        "un_dia": "Lee el periódico temprano, arregla algún dobladillo para las nietas y por la tarde mira desde la ventana a los niños del edificio que llegan del colegio.",
+        "frase": "Yo cosí para media ciudad y todavía enhebro la aguja sin gafas.",
+        "datos_usados": [
+          "estrato_predominante",
+          "pobreza_multidimensional",
+          "pob_menor_15",
+          "indice"
+        ]
+      },
+      "2010": {
+        "nombre": "Yesid Montoya",
+        "edad": 68,
+        "sexo": "hombre",
+        "vive_con": "con su esposa",
+        "de_que_vive": "De su pensión de contador, después de toda una carrera en una empresa de textiles. Todavía lleva las cuentas de un par de negocios de amigos.",
+        "salud_cerca": "Tiene seguro de salud y sus citas le quedan a un trayecto corto en carro; va con su esposa y aprovechan para hacer otras vueltas.",
+        "como_se_mueve": "Maneja su propio carro; para ir al centro prefiere el bus o un taxi para no buscar parqueadero.",
+        "un_dia": "Camina temprano con un grupo de vecinos pensionados, revisa cuentas ajenas a media mañana y por la tarde recoge a un nieto en el colegio.",
+        "frase": "Me pensioné del trabajo, no de los números.",
+        "datos_usados": [
+          "estrato_predominante",
+          "imcv",
+          "pob_65_mas",
+          "indice"
+        ]
+      },
+      "2020": {
+        "nombre": "Amparo Vélez",
+        "edad": 77,
+        "sexo": "mujer",
+        "vive_con": "sola, en su apartamento",
+        "de_que_vive": "De su pensión de profesora universitaria de química. No tiene otros ingresos y le alcanza para vivir tranquila.",
+        "salud_cerca": "Tiene varios consultorios y clínicas dentro de la misma comuna; pide las citas por teléfono y llega en taxi en pocos minutos.",
+        "como_se_mueve": "Hace a pie las vueltas cercanas y toma el metro en una de las estaciones de la comuna cuando va al centro; de noche, taxi.",
+        "un_dia": "Riega las matas, hace las compras a pie, habla por videollamada con el hijo que vive fuera y termina el día leyendo.",
+        "frase": "En mi edificio ya somos más los de bastón que los de triciclo.",
+        "datos_usados": [
+          "personas_por_hogar",
+          "equipamientos_salud",
+          "estaciones_metro",
+          "indice",
+          "anio_cruce"
+        ]
+      },
+      "2030": {
+        "nombre": "Bernardo Giraldo",
+        "edad": 90,
+        "sexo": "hombre",
+        "vive_con": "en un hogar de cuidado para personas mayores, en habitación propia",
+        "de_que_vive": "De los arriendos de unos locales y de lo que completan sus hijos para pagar el hogar. Fue comerciante de repuestos para carro y nunca cotizó a pensión.",
+        "salud_cerca": "En el hogar hay enfermería permanente y un médico que pasa cada semana; para los exámenes lo lleva una hija a un centro de salud cercano.",
+        "como_se_mueve": "Con caminador por los corredores y el jardín del hogar; afuera solo sale acompañado, en el carro de algún hijo.",
+        "un_dia": "Desayuna con sus compañeros de mesa, juega dominó antes del almuerzo y espera la visita de la tarde para preguntar cómo van los arriendos.",
+        "frase": "Vendí repuestos toda la vida; ahora el que necesita repuestos soy yo.",
+        "datos_usados": [
+          "equipamientos_asistencia_social",
+          "estrato_predominante",
+          "pob_65_mas",
+          "indice"
+        ]
+      },
+      "2040": {
+        "nombre": "Catalina Zuluaga",
+        "edad": 66,
+        "sexo": "mujer",
+        "vive_con": "con su hermana mayor",
+        "de_que_vive": "Sigue atendiendo pacientes algunos días en su consultorio de odontología. Todavía no se ha pensionado y completa con ahorros.",
+        "salud_cerca": "Tiene seguro de salud y varios centros de atención dentro de la comuna; llega en un trayecto corto y de paso acompaña a su hermana a sus controles.",
+        "como_se_mueve": "Maneja para ir al consultorio y usa el metro cuando va al centro; las vueltas cercanas las hace a pie.",
+        "un_dia": "Atiende pacientes por la mañana, almuerza con su hermana y por la tarde va a clase de natación con vecinas de su edad.",
+        "frase": "Antes atendía muchos niños; ahora casi todos mis pacientes tienen mi edad.",
+        "datos_usados": [
+          "personas_por_hogar",
+          "equipamientos_salud",
+          "estaciones_metro",
+          "pob_menor_15",
+          "indice"
+        ]
+      },
+      "2050": {
+        "nombre": "Daniel Jaramillo",
+        "edad": 79,
+        "sexo": "hombre",
+        "vive_con": "con un inquilino joven al que le arrienda una habitación de su apartamento",
+        "de_que_vive": "De su pensión de ingeniero de sistemas y del arriendo de la habitación. Es viudo y sus hijos viven en otras ciudades.",
+        "salud_cerca": "Tiene atención a pocos minutos de la casa; va solo a los controles y el inquilino lo acompaña cuando hay algún examen largo.",
+        "como_se_mueve": "Dejó de manejar hace unos años; ahora camina hasta la estación de metro más cercana o pide un taxi.",
+        "un_dia": "Desayuna con el inquilino antes de que salga a trabajar, va a un taller de carpintería con otros mayores y por la tarde les arregla el computador a los vecinos.",
+        "frase": "En la cuadra hay más perros que niños, y más viejos que perros.",
+        "datos_usados": [
+          "personas_por_hogar",
+          "estaciones_metro",
+          "pob_65_mas",
+          "pob_menor_15",
+          "indice"
+        ]
+      }
+    },
+    "15": {
+      "2000": {
+        "nombre": "Ernestina Zuluaga",
+        "edad": 78,
+        "sexo": "mujer",
+        "vive_con": "con su hijo, su nuera y dos nietos en edad escolar",
+        "de_que_vive": "Fue modista de barrio y nunca cotizó para pensión. Vive de lo que aporta su hijo y de los arreglos de ropa que todavía recibe en la casa.",
+        "salud_cerca": "Camina unas cuadras hasta el centro de salud más cercano; cuando la cita es más lejos, el hijo la acompaña en bus.",
+        "como_se_mueve": "A pie por la cuadra para las vueltas diarias y en bus, siempre acompañada, cuando tiene que salir del barrio.",
+        "un_dia": "Despacha a los nietos para la escuela, cose dobladillos junto a la ventana hasta la tarde y al final del día se sienta en la puerta a conversar con las vecinas.",
+        "frase": "En esta cuadra todavía hay más niños que viejos, y eso me gusta.",
+        "datos_usados": [
+          "estrato_predominante",
+          "pob_menor_15",
+          "pob_65_mas",
+          "indice"
+        ]
+      },
+      "2010": {
+        "nombre": "Fabiola Ospina",
+        "edad": 67,
+        "sexo": "mujer",
+        "vive_con": "con su esposo",
+        "de_que_vive": "Fue operaria de una fábrica y se jubiló con una pensión pequeña. Con eso y lo que recibe el esposo sostienen la casa sin deudas.",
+        "salud_cerca": "Pide sus citas por teléfono y va en bus al centro de salud que le corresponde; los controles los lleva al día.",
+        "como_se_mueve": "Camina para el mercado y la iglesia, y toma bus para ir al centro de la ciudad o a visitar a los hijos.",
+        "un_dia": "Madruga a caminar con dos antiguas compañeras de la fábrica, hace el almuerzo para ella y su esposo y por la tarde cuida un rato a la nieta que le dejan los jueves.",
+        "frase": "Trabajé media vida en la fábrica; la pensión no es mucha, pero es mía.",
+        "datos_usados": [
+          "estrato_predominante",
+          "pobreza_multidimensional",
+          "personas_por_hogar",
+          "indice"
+        ]
+      },
+      "2020": {
+        "nombre": "Gilberto Cardona",
+        "edad": 84,
+        "sexo": "hombre",
+        "vive_con": "solo, con una familia inquilina en la otra parte de la casa",
+        "de_que_vive": "Tuvo taller de mecánica propio y no alcanzó pensión. Vive del arriendo de media casa y del local donde quedaba el taller.",
+        "salud_cerca": "Tiene un punto de atención a pocas cuadras y va caminando despacio con bastón; para exámenes más complejos una hija lo recoge en carro.",
+        "como_se_mueve": "Por el barrio anda a pie y sin afán; como en la comuna no hay estación, para salir usa bus o taxi, casi siempre con alguien de la familia.",
+        "un_dia": "Abre temprano el portón, revisa que el local arrendado esté en orden, almuerza lo que le sube la inquilina y pasa la tarde oyendo radio y saludando a los conocidos que pasan.",
+        "frase": "Yo arreglé carros toda la vida; ahora el que necesita taller soy yo.",
+        "datos_usados": [
+          "equipamientos_salud",
+          "estaciones_metro",
+          "indice",
+          "anio_cruce",
+          "estrato_predominante"
+        ]
+      },
+      "2030": {
+        "nombre": "Hilda Montoya",
+        "edad": 72,
+        "sexo": "mujer",
+        "vive_con": "con su hermana mayor",
+        "de_que_vive": "Fue profesora de primaria y vive de su pensión de docente. Entre las dos hermanas reparten los gastos de la casa.",
+        "salud_cerca": "Va caminando a uno de los centros de atención de la comuna y de paso acompaña a su hermana a los controles.",
+        "como_se_mueve": "Camina bastante por el barrio y toma bus para conectarse con la estación más cercana, que queda fuera de la comuna.",
+        "un_dia": "Desayuna con su hermana, da una clase de lectura a un grupo de vecinos mayores, hace las compras a pie y en la noche llama a su sobrino para saber cómo va todo.",
+        "frase": "Antes me faltaban pupitres; ahora en el barrio sobran y faltan bancas para viejos.",
+        "datos_usados": [
+          "indice",
+          "pob_menor_15",
+          "pob_65_mas",
+          "estaciones_metro",
+          "pobreza_multidimensional"
+        ]
+      },
+      "2040": {
+        "nombre": "Inés Arboleda",
+        "edad": 90,
+        "sexo": "mujer",
+        "vive_con": "en un hogar de cuidado para personas mayores, dentro de la misma comuna",
+        "de_que_vive": "Tuvo una papelería durante décadas y no tiene pensión. El hogar se paga con el arriendo de su casa y el aporte de sus dos hijos.",
+        "salud_cerca": "En el hogar le hacen los controles básicos y para lo demás la llevan en carro a un centro de atención cercano.",
+        "como_se_mueve": "Dentro del hogar camina con caminador; sale poco y siempre en carro con alguno de los hijos o con una cuidadora.",
+        "un_dia": "Se levanta temprano, hace los ejercicios con el grupo, lleva las cuentas del bazar del hogar porque nadie suma como ella y en la tarde recibe visita de antiguos clientes.",
+        "frase": "Vendí cuadernos a medio barrio; hoy esos niños son abuelos y me visitan.",
+        "datos_usados": [
+          "equipamientos_asistencia_social",
+          "pob_65_mas",
+          "indice",
+          "personas_por_hogar"
+        ]
+      },
+      "2050": {
+        "nombre": "Juan Camilo Giraldo",
+        "edad": 66,
+        "sexo": "hombre",
+        "vive_con": "con su pareja; no tuvieron hijos",
+        "de_que_vive": "Fue técnico en refrigeración por cuenta propia y cotizó a ratos, así que todavía no tiene pensión. Vive de reparaciones ocasionales, de sus ahorros y del sueldo de su pareja.",
+        "salud_cerca": "Pide las citas con anticipación y va a pie al centro de atención de la comuna; dice que la sala de espera está llena de gente de su edad o mayor.",
+        "como_se_mueve": "Camina o va en bicicleta a los trabajos cercanos y toma bus para salir de la comuna, porque sigue sin haber estación adentro.",
+        "un_dia": "Atiende una o dos reparaciones en la mañana, almuerza en casa, ayuda a una vecina mayor con sus mandados y al caer la tarde sale a caminar con su pareja por un barrio donde se ven pocos niños.",
+        "frase": "No me jubilé del todo: una nevera dañada todavía me saca de la casa.",
+        "datos_usados": [
+          "indice",
+          "pob_menor_15",
+          "pob_65_mas",
+          "personas_por_hogar",
+          "estaciones_metro"
+        ]
+      }
+    },
+    "16": {
+      "2000": {
+        "nombre": "Lucila Arroyave",
+        "edad": 78,
+        "sexo": "mujer",
+        "vive_con": "con su hijo, su nuera y tres nietos",
+        "de_que_vive": "Fue modista toda la vida y todavía hace arreglos de ropa para las vecinas. No tiene pensión; su hijo sostiene la casa.",
+        "salud_cerca": "Va al centro de salud más cercano en bus, acompañada por su nuera, y pide las citas con tiempo.",
+        "como_se_mueve": "Camina por la cuadra hasta la tienda y la iglesia; para salir del barrio toma bus con algún familiar.",
+        "un_dia": "Madruga a despachar a los nietos para la escuela, cose un par de ruedos en la máquina y por la tarde se sienta en la puerta a conversar con las vecinas.",
+        "frase": "Con tanto niño en la casa, a mí no me queda tiempo de aburrirme.",
+        "datos_usados": [
+          "estrato_predominante",
+          "pob_menor_15",
+          "indice",
+          "pob_65_mas"
+        ]
+      },
+      "2010": {
+        "nombre": "Marco Aurelio Giraldo",
+        "edad": 67,
+        "sexo": "hombre",
+        "vive_con": "con su esposa y una hija soltera",
+        "de_que_vive": "Fue obrero de una fábrica textil y recibe una pensión pequeña. Su hija trabaja y ayuda con los servicios.",
+        "salud_cerca": "Camina hasta el centro de salud más cercano para los controles; si lo mandan a un especialista, va en bus.",
+        "como_se_mueve": "Anda a pie por el barrio y toma bus para ir al centro de la ciudad a hacer vueltas.",
+        "un_dia": "Sale temprano a caminar con dos antiguos compañeros de la fábrica, hace el mercado del día y por la tarde arregla lo que se dañe en la casa.",
+        "frase": "Toda la vida trabajé con horario; ahora el horario lo pongo yo.",
+        "datos_usados": [
+          "estrato_predominante",
+          "imcv",
+          "pobreza_multidimensional",
+          "indice"
+        ]
+      },
+      "2020": {
+        "nombre": "Nohemy Zapata",
+        "edad": 84,
+        "sexo": "mujer",
+        "vive_con": "sola; una sobrina la visita los fines de semana",
+        "de_que_vive": "Fue maestra de primaria y vive de su pensión. Le alcanza para lo necesario y para pagarle a una señora que le ayuda dos días a la semana.",
+        "salud_cerca": "Uno de los centros de salud de la comuna le queda a pocas cuadras y va caminando despacio; para exámenes más lejos pide un taxi.",
+        "como_se_mueve": "Camina por su cuadra con bastón; como en la comuna no hay estación de metro, sale en taxi o en bus con su sobrina.",
+        "un_dia": "Lee el periódico en la mañana, llama por teléfono a dos antiguas colegas y por la tarde le revisa las tareas al hijo de la vecina.",
+        "frase": "En la cuadra ya somos casi tantos viejos como niños, y se nota.",
+        "datos_usados": [
+          "indice",
+          "anio_cruce",
+          "equipamientos_salud",
+          "estaciones_metro",
+          "personas_por_hogar"
+        ]
+      },
+      "2030": {
+        "nombre": "Octavio Henao",
+        "edad": 71,
+        "sexo": "hombre",
+        "vive_con": "con un inquilino al que le arrienda una pieza de la casa",
+        "de_que_vive": "Tuvo una tienda de barrio y todavía la abre por las mañanas. No se pensionó; vive de la tienda y del arriendo de la pieza.",
+        "salud_cerca": "Va a pie al centro de salud de la comuna para los controles y aprovecha el camino para saludar a los clientes.",
+        "como_se_mueve": "Se mueve a pie por el barrio; para surtir la tienda toma bus hasta la plaza, porque en la comuna no hay metro.",
+        "un_dia": "Abre la tienda a las seis, fía lo justo a los vecinos de siempre, cierra al mediodía y dedica la tarde a las cuentas y a descansar.",
+        "frase": "Pensión no tengo, pero la tienda y la pieza arrendada me sostienen.",
+        "datos_usados": [
+          "estrato_predominante",
+          "pobreza_multidimensional",
+          "equipamientos_salud",
+          "estaciones_metro",
+          "pob_65_mas",
+          "indice"
+        ]
+      },
+      "2040": {
+        "nombre": "Piedad Londoño",
+        "edad": 90,
+        "sexo": "mujer",
+        "vive_con": "en un hogar de cuidado para personas mayores de la comuna",
+        "de_que_vive": "Fue auxiliar de enfermería y recibe su pensión. Con eso y un aporte de su hijo se paga el hogar.",
+        "salud_cerca": "En el hogar le hacen los controles básicos; para lo demás la llevan en carro a un centro de salud cercano de la comuna.",
+        "como_se_mueve": "Usa caminador dentro del hogar y sale poco; cuando sale es acompañada y en carro.",
+        "un_dia": "Desayuna con sus compañeras de mesa, le corrige con humor la técnica a la cuidadora nueva y por la tarde recibe la visita de su hijo.",
+        "frase": "Yo cuidé gente toda la vida; ahora me dejo cuidar, pero opino.",
+        "datos_usados": [
+          "equipamientos_asistencia_social",
+          "equipamientos_salud",
+          "pob_65_mas",
+          "indice",
+          "imcv"
+        ]
+      },
+      "2050": {
+        "nombre": "Robinson Tabares",
+        "edad": 76,
+        "sexo": "hombre",
+        "vive_con": "con su hermano mayor, viudo",
+        "de_que_vive": "Fue técnico independiente en reparación de computadores y no alcanzó a pensionarse. Vive de unos ahorros, de arreglos ocasionales y de lo que aporta su hermano pensionado.",
+        "salud_cerca": "Tiene un centro de salud de la comuna a unas cuadras y va caminando; acompaña también a su hermano a las citas.",
+        "como_se_mueve": "Camina por el barrio para casi todo y toma bus cuando debe ir a otra parte de la ciudad.",
+        "un_dia": "Prepara el desayuno para los dos, atiende en la sala a algún vecino que le trae un aparato dañado y al caer la tarde sale a caminar con su hermano.",
+        "frase": "Niños casi no se ven; aquí los vecinos nos cuidamos entre viejos.",
+        "datos_usados": [
+          "indice",
+          "pob_menor_15",
+          "pob_65_mas",
+          "personas_por_hogar",
+          "estaciones_metro",
+          "equipamientos_salud"
+        ]
+      }
+    },
+    "50": {
+      "2000": {
+        "nombre": "Samuel Arboleda",
+        "edad": 78,
+        "sexo": "hombre",
+        "vive_con": "con su esposa, un hijo, la nuera y tres nietos",
+        "de_que_vive": "Fue arriero y jornalero de fincas y nunca cotizó para pensión. Vive de lo que da una parcela pequeña y de lo que aporta el hijo.",
+        "salud_cerca": "Camina hasta el centro de salud más cercano para lo básico; para algo más serio le toca bajar en bus a la ciudad y perder el día.",
+        "como_se_mueve": "A pie por caminos de loma, despacio y con un bastón de palo; a la ciudad va en bus, pocas veces al año.",
+        "un_dia": "Madruga a revisar el plátano y la caña, almuerza con los nietos cuando vuelven de la escuela y por la tarde se sienta en el corredor a ver quién sube por el camino.",
+        "frase": "Aquí todavía hay más niños que viejos, y eso se oye.",
+        "datos_usados": [
+          "estrato_predominante",
+          "pobreza_multidimensional",
+          "pct_area_amenaza_alta",
+          "pob_menor_15",
+          "indice"
+        ]
+      },
+      "2010": {
+        "nombre": "Tulia Bedoya",
+        "edad": 67,
+        "sexo": "mujer",
+        "vive_con": "con su esposo y una nieta adolescente",
+        "de_que_vive": "Cocinó muchos años en un restaurante de carretera, sin contrato ni pensión. Hoy vende huevos, gallinas y envueltos por encargo, y una hija le manda algo cada mes.",
+        "salud_cerca": "Va al centro de salud más cercano para los controles; los exámenes y los especialistas quedan en la ciudad, a un viaje largo en bus.",
+        "como_se_mueve": "Camina por la vereda, parando a descansar en las subidas; para ir a la ciudad toma el bus temprano y vuelve en el último.",
+        "un_dia": "Recoge los huevos al amanecer, cocina los encargos de la semana, los entrega a pie por la vereda y por la noche le revisa las tareas a la nieta.",
+        "frase": "Pensión no tengo, pero clientela sí, y con eso me defiendo.",
+        "datos_usados": [
+          "pobreza_multidimensional",
+          "estrato_predominante",
+          "pct_area_amenaza_alta",
+          "indice"
+        ]
+      },
+      "2020": {
+        "nombre": "Virgelina Cano",
+        "edad": 84,
+        "sexo": "mujer",
+        "vive_con": "con su hermana menor, que también es persona mayor",
+        "de_que_vive": "Fue maestra de escuela rural y recibe una pensión pequeña, con la que sostienen la casa las dos.",
+        "salud_cerca": "El único centro de salud del corregimiento le queda a una buena caminada, así que va acompañada; para especialistas baja a la ciudad con un sobrino.",
+        "como_se_mueve": "Sale poco y siempre del brazo de alguien, porque el camino tiene pendiente; a la ciudad va en bus o en el carro de un vecino, pues no hay estación cerca.",
+        "un_dia": "Lee un rato en la mañana, ayuda a su hermana con el almuerzo, recibe a algún exalumno que pasa a saludar y se acuesta temprano.",
+        "frase": "Les enseñé a leer a los que hoy ya son abuelos.",
+        "datos_usados": [
+          "equipamientos_salud",
+          "estaciones_metro",
+          "personas_por_hogar",
+          "pct_area_amenaza_alta",
+          "pob_65_mas"
+        ]
+      },
+      "2030": {
+        "nombre": "Yesid Montoya",
+        "edad": 69,
+        "sexo": "hombre",
+        "vive_con": "con su compañera",
+        "de_que_vive": "Manejó por cuenta propia un bus escalera entre el corregimiento y la ciudad, sin cotizar para pensión. Hoy hace acarreos con una camioneta vieja y recibe un auxilio para personas mayores.",
+        "salud_cerca": "En el corregimiento hay un solo centro de salud y él llega en su camioneta; muchas veces lleva de paso a vecinos mayores que no tienen cómo ir.",
+        "como_se_mueve": "Todavía maneja, solo de día y sin afán; sin estaciones cerca, la camioneta y el bus son la única forma de llegar a la ciudad.",
+        "un_dia": "Hace un acarreo temprano, lleva a una vecina a su cita, almuerza en la casa y por la tarde arregla lo que le suene raro al motor.",
+        "frase": "Antes llevaba niños a estudiar; ahora llevo viejos a las citas.",
+        "datos_usados": [
+          "anio_cruce",
+          "indice",
+          "estaciones_metro",
+          "equipamientos_salud",
+          "pobreza_multidimensional"
+        ]
+      },
+      "2040": {
+        "nombre": "Amparo Londoño",
+        "edad": 91,
+        "sexo": "mujer",
+        "vive_con": "con su hija, que ya pasó de los sesenta y es quien la cuida",
+        "de_que_vive": "Tuvo una tienda durante décadas y no tiene pensión. Vive del arriendo del local y de lo que aporta la hija.",
+        "salud_cerca": "Casi no sale: una vecina le toma la presión en la casa y, cuando hay cita en el único centro de salud del corregimiento, la llevan en carro.",
+        "como_se_mueve": "Dentro de la casa anda con caminador; las escalas de la entrada son su límite y solo las baja acompañada.",
+        "un_dia": "Desayuna despacio, se sienta junto a la ventana a saludar a los que pasan, hace las cuentas del arriendo de memoria y conversa con la hija hasta que oscurece.",
+        "frase": "Aquí no hay hogar para viejos; mi casa es el hogar.",
+        "datos_usados": [
+          "equipamientos_asistencia_social",
+          "equipamientos_salud",
+          "pct_area_amenaza_alta",
+          "personas_por_hogar",
+          "pob_65_mas",
+          "indice"
+        ]
+      },
+      "2050": {
+        "nombre": "Bibiana Zapata",
+        "edad": 74,
+        "sexo": "mujer",
+        "vive_con": "sola, en la casa que fue de sus padres",
+        "de_que_vive": "Trabajó muchos años como operaria de confección en la ciudad y recibe una pensión pequeña. La completa con lo que saca de la huerta.",
+        "salud_cerca": "Va caminando al centro de salud del corregimiento para los controles; para especialistas baja a la ciudad en bus y procura juntar varias vueltas en un solo viaje.",
+        "como_se_mueve": "Camina a diario con vecinas de su edad y se turnan para acompañarse; a la ciudad va en bus, porque no hay estación cerca.",
+        "un_dia": "Riega la huerta temprano, sale a caminar con las vecinas, pasa frente a la escuela casi vacía y en la tarde llama a los sobrinos que viven en la ciudad.",
+        "frase": "En la escuela sobran pupitres; en la caminada ya no cabemos.",
+        "datos_usados": [
+          "pob_menor_15",
+          "pob_65_mas",
+          "indice",
+          "personas_por_hogar",
+          "estaciones_metro",
+          "equipamientos_salud"
+        ]
+      }
+    },
+    "60": {
+      "2000": {
+        "nombre": "Clementina Arboleda",
+        "edad": 81,
+        "sexo": "mujer",
+        "vive_con": "con su hijo, su nuera y cuatro nietos",
+        "de_que_vive": "No tiene pensión. Cultivó hortalizas toda la vida; hoy la sostiene su hijo y ella aporta vendiendo los huevos de sus gallinas.",
+        "salud_cerca": "Va al centro de salud más cercano solo cuando tiene cita, en bus y acompañada por una nieta; lo demás lo resuelve en casa.",
+        "como_se_mueve": "Camina despacio por la cuadra y casi no sale del corregimiento; cuando le toca ir a la ciudad va en bus con alguien de la familia.",
+        "un_dia": "Madruga a darles de comer a las gallinas, deja listo el almuerzo para los nietos que llegan de la escuela y por la tarde se sienta en la puerta a ver jugar a los niños de la cuadra.",
+        "frase": "En esta casa nunca falta un niño que me haga los mandados.",
+        "datos_usados": [
+          "indice",
+          "pob_menor_15",
+          "estrato_predominante",
+          "pobreza_multidimensional"
+        ]
+      },
+      "2010": {
+        "nombre": "Darío Londoño",
+        "edad": 68,
+        "sexo": "hombre",
+        "vive_con": "con su esposa y una hija soltera",
+        "de_que_vive": "Recibe una pensión pequeña después de trabajar como conductor de bus. La hija aporta con su sueldo para completar los gastos.",
+        "salud_cerca": "Va en bus al centro de salud más cercano; para ver especialistas tiene que ir hasta la ciudad y se le va toda la mañana.",
+        "como_se_mueve": "En bus, por rutas que conoce de memoria; a la tienda y a las vueltas del barrio va a pie.",
+        "un_dia": "Acompaña a la esposa a hacer las vueltas, compra lo del almuerzo en la tienda y por la tarde conversa en la esquina con otros conductores retirados, entre muchachos que salen del colegio.",
+        "frase": "Manejé bus toda la vida y ahora me toca esperarlo como cualquiera.",
+        "datos_usados": [
+          "estrato_predominante",
+          "imcv",
+          "indice",
+          "pob_65_mas"
+        ]
+      },
+      "2020": {
+        "nombre": "Elvia Tangarife",
+        "edad": 74,
+        "sexo": "mujer",
+        "vive_con": "con su hermana viuda y un sobrino",
+        "de_que_vive": "No alcanzó a pensionarse después de años como costurera en talleres de confección. Vive de arreglos de ropa que hace en casa y de un auxilio para personas mayores.",
+        "salud_cerca": "Uno de los centros de salud del corregimiento le queda a pocos minutos a pie; para los exámenes va a la ciudad en el cable.",
+        "como_se_mueve": "A pie por el barrio, casi siempre con la hermana; para ir a la ciudad toma el cable y, si va cargada con telas, el bus.",
+        "un_dia": "Cose desde temprano los encargos de las vecinas, almuerza con la hermana y por la tarde va a un grupo de personas mayores que se reúne en una sede cercana.",
+        "frase": "Yo no me jubilé; la máquina de coser sigue prendida.",
+        "datos_usados": [
+          "equipamientos_salud",
+          "estaciones_metro",
+          "equipamientos_asistencia_social",
+          "pobreza_multidimensional",
+          "personas_por_hogar"
+        ]
+      },
+      "2030": {
+        "nombre": "Fabio Ospina",
+        "edad": 88,
+        "sexo": "hombre",
+        "vive_con": "en un hogar de cuidado para personas mayores del corregimiento, donde comparte cuarto con otro residente",
+        "de_que_vive": "No tiene pensión. Fue maestro de obra; el cupo en el hogar lo sostienen entre sus tres hijos y un auxilio para personas mayores.",
+        "salud_cerca": "Lo atiende el personal del hogar y, cuando hace falta, lo llevan al centro de salud del corregimiento, que queda cerca.",
+        "como_se_mueve": "Con caminador dentro del hogar; sale poco, y casi siempre en taxi o en el carro de un hijo.",
+        "un_dia": "Desayuna con los compañeros, revisa con ojo de constructor los arreglos que le hacen al patio y espera la visita de alguno de los hijos después del almuerzo.",
+        "frase": "Levanté muchas casas ajenas; aquí por lo menos tengo con quién conversar.",
+        "datos_usados": [
+          "equipamientos_asistencia_social",
+          "equipamientos_salud",
+          "pob_65_mas",
+          "indice",
+          "estrato_predominante"
+        ]
+      },
+      "2040": {
+        "nombre": "Gladys Cardona",
+        "edad": 79,
+        "sexo": "mujer",
+        "vive_con": "sola; su hija vive a pocas cuadras",
+        "de_que_vive": "Tiene una pensión pequeña por sus años como auxiliar de enfermería. Con eso cubre lo básico, y la hija le ayuda con el mercado.",
+        "salud_cerca": "Pide ella misma sus citas en el centro de salud del corregimiento y va a pie con tiempo; a los especialistas en la ciudad llega en el cable.",
+        "como_se_mueve": "Camina a diario por el barrio para hacer sus compras; para ir a la ciudad usa el cable y regresa antes de que oscurezca.",
+        "un_dia": "Riega las matas, les toma la presión a dos vecinas mayores que se lo piden, almuerza donde su hija y vuelve temprano a una cuadra donde ya se oyen menos niños que antes.",
+        "frase": "Cuidé enfermos toda la vida; ahora me cuido yo, y sola me defiendo.",
+        "datos_usados": [
+          "pob_65_mas",
+          "pob_menor_15",
+          "indice",
+          "estaciones_metro",
+          "equipamientos_salud"
+        ]
+      },
+      "2050": {
+        "nombre": "Harold Quintero",
+        "edad": 71,
+        "sexo": "hombre",
+        "vive_con": "con su esposa; le arriendan una pieza de la casa a un inquilino",
+        "de_que_vive": "No tiene pensión. Fue mecánico de motos con taller propio; vive del arriendo de la pieza, de arreglos ocasionales y de lo que manda su hijo.",
+        "salud_cerca": "Va al centro de salud del corregimiento, donde la sala de espera se llena de gente de su edad; por eso pide las citas con tiempo.",
+        "como_se_mueve": "Todavía usa su moto para trayectos cortos; para ir a la ciudad prefiere el cable y deja la moto guardada.",
+        "un_dia": "Le revisa la moto a algún vecino en el garaje, almuerza con la esposa y por la tarde se sienta afuera con otros mayores de la cuadra, donde pasan pocos niños.",
+        "frase": "Antes arreglaba motos de muchachos; ahora en la cuadra casi todos somos viejos.",
+        "datos_usados": [
+          "indice",
+          "anio_cruce",
+          "pob_65_mas",
+          "pob_menor_15",
+          "estrato_predominante",
+          "estaciones_metro"
+        ]
+      }
+    },
+    "70": {
+      "2000": {
+        "nombre": "Isaura Tabares",
+        "edad": 78,
+        "sexo": "mujer",
+        "vive_con": "con su hija, su yerno y cuatro nietos",
+        "de_que_vive": "Cultivó y vendió hortalizas toda la vida y todavía cría gallinas para vender huevos. No tiene pensión; el resto lo ponen la hija y el yerno.",
+        "salud_cerca": "Va caminando al centro de salud más cercano cuando hay consulta; para un especialista le toca ir en bus hasta la ciudad, acompañada por la hija.",
+        "como_se_mueve": "A pie por la cuadra y la vereda; en bus cuando tiene que ir a la ciudad, casi siempre con alguien de la casa.",
+        "un_dia": "Madruga a dar de comer a las gallinas, despacha a los nietos para la escuela y por la tarde vende los huevos entre los vecinos.",
+        "frase": "En esta cuadra hay más niños que gallinas, y eso que tengo bastantes.",
+        "datos_usados": [
+          "estrato_predominante",
+          "pobreza_multidimensional",
+          "pob_menor_15",
+          "indice"
+        ]
+      },
+      "2010": {
+        "nombre": "Joaquín Emilio Rendón",
+        "edad": 67,
+        "sexo": "hombre",
+        "vive_con": "con su esposa y un hijo soltero",
+        "de_que_vive": "Fue obrero en una ladrillera y logró una pensión pequeña. La completa con arreglos de albañilería que le encargan los vecinos.",
+        "salud_cerca": "Pide las citas en el centro de salud más cercano y va caminando; los exámenes se los hacen en la ciudad y va en bus.",
+        "como_se_mueve": "Camina por el barrio para sus trabajos; para ir a la ciudad toma el bus y allá hace los trasbordos que hagan falta.",
+        "un_dia": "Desayuna temprano, repella un muro o arregla un techo donde algún vecino y al final de la tarde se sienta en la acera a ver a los muchachos jugar fútbol.",
+        "frase": "Toda la vida haciendo ladrillo y todavía me fijo en cómo pegan los muros.",
+        "datos_usados": [
+          "estrato_predominante",
+          "imcv",
+          "pob_65_mas",
+          "pob_menor_15",
+          "indice"
+        ]
+      },
+      "2020": {
+        "nombre": "Ligia Bedoya",
+        "edad": 84,
+        "sexo": "mujer",
+        "vive_con": "con su hermana menor, también viuda",
+        "de_que_vive": "Fue modista en su propia casa y nunca cotizó. Vive de un auxilio para personas mayores y de lo que le mandan dos hijos.",
+        "salud_cerca": "El único centro de salud del corregimiento le sirve para controles y fórmulas; para todo lo demás un sobrino la lleva en bus a la ciudad.",
+        "como_se_mueve": "Sale poco y siempre acompañada: a pie hasta la tienda y el centro de salud, y en bus para las citas lejanas, porque no hay estación cerca.",
+        "un_dia": "Arregla la casa despacio con la hermana, cose algún ruedo que todavía le encargan y por la tarde reza el rosario con dos vecinas.",
+        "frase": "Mi hermana y yo nos acompañamos; lo difícil es cuando toca ir lejos al médico.",
+        "datos_usados": [
+          "equipamientos_salud",
+          "estaciones_metro",
+          "personas_por_hogar",
+          "pobreza_multidimensional",
+          "pob_65_mas"
+        ]
+      },
+      "2030": {
+        "nombre": "Marleny Agudelo",
+        "edad": 71,
+        "sexo": "mujer",
+        "vive_con": "sola, con una inquilina en la pieza de atrás",
+        "de_que_vive": "Trabajó como empleada doméstica y no alcanzó pensión. Vive de una tienda pequeña en la sala de su casa y del arriendo de la pieza.",
+        "salud_cerca": "Va a pie al centro de salud del corregimiento para los controles; a las citas con especialista va en bus y deja la tienda encargada a la inquilina.",
+        "como_se_mueve": "A pie por el barrio; en bus hasta la ciudad para surtir la tienda y volver con los paquetes.",
+        "un_dia": "Abre la tienda a las seis, fía lo justo, almuerza detrás del mostrador y cierra cuando ya no pasa nadie.",
+        "frase": "Cuidé casas ajenas mucho tiempo; ahora cuido la mía y mi tienda.",
+        "datos_usados": [
+          "estrato_predominante",
+          "personas_por_hogar",
+          "equipamientos_salud",
+          "pobreza_multidimensional",
+          "indice"
+        ]
+      },
+      "2040": {
+        "nombre": "Norberto Zapata",
+        "edad": 89,
+        "sexo": "hombre",
+        "vive_con": "con una nieta que trabaja y lo cuida",
+        "de_que_vive": "Fue conductor de bus y recibe una pensión pequeña. Con eso y el sueldo de la nieta sostienen la casa.",
+        "salud_cerca": "La nieta lo acompaña al centro de salud del corregimiento; cuando la cita es en la ciudad piden un carro, porque el viaje en bus ya lo cansa.",
+        "como_se_mueve": "Camina con bastón hasta la esquina y el centro para personas mayores del corregimiento; más lejos solo va acompañado.",
+        "un_dia": "Se levanta tarde, oye radio mientras la nieta trabaja, pasa un rato en el centro para personas mayores y espera la comida conversando con el vecino, que también enviudó.",
+        "frase": "Manejé bus media vida y ahora el que espera el bus soy yo.",
+        "datos_usados": [
+          "equipamientos_asistencia_social",
+          "estaciones_metro",
+          "personas_por_hogar",
+          "pob_65_mas",
+          "indice"
+        ]
+      },
+      "2050": {
+        "nombre": "Olga Patricia Quiceno",
+        "edad": 75,
+        "sexo": "mujer",
+        "vive_con": "sola; su único hijo vive en otra ciudad",
+        "de_que_vive": "Fue auxiliar de cocina en restaurantes y cotizó a ratos, sin alcanzar pensión. Vive de un auxilio para personas mayores, de lo que le gira el hijo y de almuerzos que vende por encargo.",
+        "salud_cerca": "Va caminando al centro de salud del corregimiento y casi siempre se encuentra con conocidos de su edad en la fila; para exámenes va en bus a la ciudad.",
+        "como_se_mueve": "A pie por el barrio para entregar los almuerzos; en bus cuando tiene vueltas en la ciudad, porque sigue sin haber estación cerca.",
+        "un_dia": "Cocina desde temprano, reparte almuerzos a cuatro vecinos mayores que viven solos y por la tarde llama al hijo.",
+        "frase": "Antes aquí se oía recreo todo el día; ahora nos saludamos entre viejos.",
+        "datos_usados": [
+          "anio_cruce",
+          "indice",
+          "pob_menor_15",
+          "pob_65_mas",
+          "personas_por_hogar",
+          "estaciones_metro"
+        ]
+      }
+    },
+    "80": {
+      "2000": {
+        "nombre": "Purificación Londoño",
+        "edad": 78,
+        "sexo": "mujer",
+        "vive_con": "con su hija, su yerno y tres nietos en edad escolar",
+        "de_que_vive": "Fue costurera a domicilio y nunca cotizó, así que no tiene pensión. Vive de lo que aportan su hija y su yerno, y todavía hace arreglos de ropa para los vecinos.",
+        "salud_cerca": "Va a pie con su hija al centro de salud más cercano; para un especialista tiene que ir en bus hasta la ciudad, y eso le toma media jornada.",
+        "como_se_mueve": "Camina por la cuadra y hasta la iglesia; fuera del corregimiento solo sale en bus y siempre acompañada.",
+        "un_dia": "Despacha a los nietos para la escuela, cose un par de ruedos en la máquina de pedal y por la tarde se sienta en la puerta a ver jugar a los niños de la cuadra.",
+        "frase": "En esta casa nunca hay silencio, y a mí me gusta así.",
+        "datos_usados": [
+          "pob_menor_15",
+          "indice",
+          "pobreza_multidimensional",
+          "personas_por_hogar"
+        ]
+      },
+      "2010": {
+        "nombre": "Rigoberto Cardona",
+        "edad": 67,
+        "sexo": "hombre",
+        "vive_con": "con su esposa y un hijo soltero que trabaja en la ciudad",
+        "de_que_vive": "Fue conductor de bus y alcanzó a pensionarse con una pensión pequeña. La completa con lo que aporta el hijo para los gastos de la casa.",
+        "salud_cerca": "Pide las citas con anticipación y va en bus; los controles de rutina los resuelve en el centro de salud más cercano y lo demás le toca en la ciudad.",
+        "como_se_mueve": "Se mueve en bus y conoce todas las rutas; dentro del barrio camina despacio, porque las lomas ya le cobran en las rodillas.",
+        "un_dia": "Madruga por costumbre, acompaña a su esposa a hacer las vueltas, conversa con los antiguos colegas en el paradero y vuelve a pie, parando a descansar en la subida.",
+        "frase": "Manejé bus media vida; ahora me toca ir de pasajero.",
+        "datos_usados": [
+          "estrato_predominante",
+          "pct_area_amenaza_alta",
+          "indice",
+          "pob_65_mas"
+        ]
+      },
+      "2020": {
+        "nombre": "Socorro Zapata",
+        "edad": 84,
+        "sexo": "mujer",
+        "vive_con": "con su hermana menor, también mayor de 65",
+        "de_que_vive": "Fue maestra de escuela primaria y vive de su pensión. Con ella sostiene la casa que comparte con su hermana, que no tiene ingresos propios.",
+        "salud_cerca": "Los controles se los hace en uno de los dos centros de salud del corregimiento, adonde llega en taxi; para los especialistas un sobrino la lleva a la ciudad.",
+        "como_se_mueve": "Sale poco y casi siempre en taxi o en el carro del sobrino; como en el corregimiento no hay estación de metro, cualquier viaje a la ciudad es largo.",
+        "un_dia": "Lee el periódico en voz alta para su hermana, revisa las tareas de los hijos de una vecina y por la tarde recibe la visita de algún exalumno que pasa a saludar.",
+        "frase": "Les enseñé a leer a medio corregimiento y todavía me saludan en la calle.",
+        "datos_usados": [
+          "equipamientos_salud",
+          "estaciones_metro",
+          "estrato_predominante",
+          "pob_65_mas"
+        ]
+      },
+      "2030": {
+        "nombre": "Tulio Agudelo",
+        "edad": 72,
+        "sexo": "hombre",
+        "vive_con": "solo en el primer piso de su casa; arrienda una pieza a un inquilino",
+        "de_que_vive": "Fue maestro de obra, siempre por contrato y sin cotizar, así que no tiene pensión. Vive del arriendo de la pieza, de un auxilio para personas mayores y de trabajos pequeños de reparación.",
+        "salud_cerca": "Va caminando al centro de salud del corregimiento; cuando lo remiten a la ciudad sale temprano en bus, porque entre la ida y la vuelta se le va el día.",
+        "como_se_mueve": "A pie por el barrio, subiendo las lomas con calma y con paradas; para ir a la ciudad toma el bus hasta la estación de metro más cercana, que queda fuera del corregimiento.",
+        "un_dia": "Revisa una gotera donde un vecino, almuerza en su casa, cobra el arriendo cuando toca y al final de la tarde juega dominó con otros jubilados de la obra.",
+        "frase": "Pensión no tengo, pero esta casa la levanté yo y me responde.",
+        "datos_usados": [
+          "pobreza_multidimensional",
+          "pct_area_amenaza_alta",
+          "estaciones_metro",
+          "equipamientos_salud",
+          "indice"
+        ]
+      },
+      "2040": {
+        "nombre": "Virgelina Ossa",
+        "edad": 90,
+        "sexo": "mujer",
+        "vive_con": "en un hogar de cuidado para personas mayores, donde comparte cuarto con otra residente",
+        "de_que_vive": "Tuvo una tienda de barrio durante décadas y no tiene pensión. Sus tres hijos pagan entre todos el hogar de cuidado.",
+        "salud_cerca": "En el hogar le controlan la presión y los medicamentos; para las citas una hija la recoge y la lleva a uno de los centros de salud del corregimiento.",
+        "como_se_mueve": "Camina con caminador por los corredores y el patio del hogar; fuera de allí solo sale en carro con alguno de sus hijos.",
+        "un_dia": "Desayuna con las compañeras, lleva de memoria las cuentas del bingo, recibe a una hija en la tarde y pregunta por los pocos niños que quedan en la familia.",
+        "frase": "Aquí me cuidan bien, pero extraño atender mi mostrador.",
+        "datos_usados": [
+          "equipamientos_asistencia_social",
+          "indice",
+          "anio_cruce",
+          "pob_65_mas",
+          "pob_menor_15"
+        ]
+      },
+      "2050": {
+        "nombre": "Yesid Castaño",
+        "edad": 75,
+        "sexo": "hombre",
+        "vive_con": "con su pareja; los dos hijos viven fuera del corregimiento",
+        "de_que_vive": "Fue mecánico de motos con taller propio y cotizó poco, así que no alcanzó pensión. Vive de la pensión pequeña de su pareja y de los arreglos que todavía hace en el garaje.",
+        "salud_cerca": "Va a pie a los controles en el centro de salud del corregimiento, que ahora se mantiene lleno de gente de su edad; para los exámenes especializados va en bus a la ciudad.",
+        "como_se_mueve": "Dejó la moto hace unos años; ahora camina por el barrio y toma el bus cuando tiene que salir, sin afán y fuera de las horas pico.",
+        "un_dia": "Abre el garaje a media mañana, cuadra un par de frenos para los vecinos, almuerza con su pareja y por la tarde saca una silla a la acera a conversar con los de la cuadra.",
+        "frase": "Antes la cuadra era de niños; ahora somos puros viejos conversando en la acera.",
+        "datos_usados": [
+          "indice",
+          "pob_menor_15",
+          "pob_65_mas",
+          "personas_por_hogar",
+          "equipamientos_salud"
+        ]
+      }
+    },
+    "90": {
+      "2000": {
+        "nombre": "Ana Tulia Grajales",
+        "edad": 81,
+        "sexo": "mujer",
+        "vive_con": "con su hijo, su nuera y cuatro nietos",
+        "de_que_vive": "Sembró flores y hortalizas toda la vida y todavía vende algunos ramos. No tiene pensión; la sostiene su hijo, que trabaja la misma tierra.",
+        "salud_cerca": "El puesto de salud más cercano le queda retirado y va solo cuando un nieto la acompaña; para algo mayor hay que ir en bus hasta la ciudad.",
+        "como_se_mueve": "Camina despacio por la vereda con un bastón de palo y casi nunca sale del corregimiento; cuando le toca ir a la ciudad, va en bus con su nuera.",
+        "un_dia": "Madruga a revisar las matas, desgrana fríjol en el corredor mientras los nietos vuelven de la escuela y se acuesta apenas oscurece.",
+        "frase": "En esta casa nunca falta un niño corriendo ni un surco por desyerbar.",
+        "datos_usados": [
+          "estrato_predominante",
+          "pob_menor_15",
+          "indice"
+        ]
+      },
+      "2010": {
+        "nombre": "Blanca Oliva Londoño",
+        "edad": 67,
+        "sexo": "mujer",
+        "vive_con": "con su esposo y un nieto adolescente",
+        "de_que_vive": "Fue cocinera en un restaurante de carretera y nunca cotizó para pensión. Hoy vende almuerzos los fines de semana a la gente que viene de paseo y su esposo jornalea cuando resulta trabajo.",
+        "salud_cerca": "Va caminando al puesto de salud más cercano para los controles; los exámenes y los especialistas son en la ciudad y eso le cuesta un día entero.",
+        "como_se_mueve": "A pie por la vereda cargando el mercado y en bus cuando tiene que ir a la ciudad; el pasaje lo cuenta dentro de los gastos de la semana.",
+        "un_dia": "Deja el almuerzo adelantado desde temprano, despacha al nieto para el colegio, lava ollas toda la tarde y en la noche hace cuentas con su esposo.",
+        "frase": "Yo no tengo pensión, tengo fogón, y con eso me defiendo.",
+        "datos_usados": [
+          "estrato_predominante",
+          "pobreza_multidimensional",
+          "imcv"
+        ]
+      },
+      "2020": {
+        "nombre": "Carlos Arturo Zapata",
+        "edad": 74,
+        "sexo": "hombre",
+        "vive_con": "solo; le arrienda una pieza de la casa a un inquilino",
+        "de_que_vive": "Fue conductor de bus y logró una pensión pequeña. La completa con el arriendo de la pieza.",
+        "salud_cerca": "Tiene un solo centro de salud en el corregimiento y allá va a los controles; para especialistas pide la cita con tiempo y viaja a la ciudad.",
+        "como_se_mueve": "Camina hasta la estación del cable para conectarse con la ciudad, o toma el bus cuando lleva paquetes; por la vereda anda a pie y sin afán.",
+        "un_dia": "Barre el patio, conversa un rato con el inquilino, va a pie por el pan y dedica la tarde a arreglar un radio viejo que no quiere botar.",
+        "frase": "Manejé bus toda la vida; ahora el que me lleva es el cable.",
+        "datos_usados": [
+          "estaciones_metro",
+          "equipamientos_salud",
+          "estrato_predominante",
+          "pob_65_mas"
+        ]
+      },
+      "2030": {
+        "nombre": "Dioselina Soto",
+        "edad": 90,
+        "sexo": "mujer",
+        "vive_con": "con una hija que la cuida",
+        "de_que_vive": "Fue costurera a domicilio y no tiene pensión. Vive de lo que aportan sus hijos y de un auxilio para personas mayores.",
+        "salud_cerca": "Su hija la lleva en carro de un vecino al único centro de salud del corregimiento; cuando la remiten a la ciudad, el viaje la deja cansada dos días.",
+        "como_se_mueve": "Dentro de la casa con caminador; afuera solo sale acompañada, en carro o del brazo de su hija hasta la casa de al lado.",
+        "un_dia": "Desayuna tarde, se sienta junto a la ventana a ver quién pasa, recibe la visita de una vecina de su misma edad y le corrige a su hija los dobladillos.",
+        "frase": "Ya no enhebro la aguja, pero todavía sé cuándo una costura quedó torcida.",
+        "datos_usados": [
+          "equipamientos_salud",
+          "pobreza_multidimensional",
+          "pob_65_mas",
+          "indice"
+        ]
+      },
+      "2040": {
+        "nombre": "Elizabeth Alzate",
+        "edad": 71,
+        "sexo": "mujer",
+        "vive_con": "con su hermana mayor",
+        "de_que_vive": "Fue maestra de escuela rural y tiene pensión. Con eso sostiene la casa y ayuda a su hermana, que no tiene ingreso propio.",
+        "salud_cerca": "Va caminando al centro de salud del corregimiento y acompaña a su hermana a las citas; para los especialistas viajan juntas a la ciudad.",
+        "como_se_mueve": "A pie por la vereda casi todos los días y en el cable cuando tiene vueltas en la ciudad; si va con su hermana, prefieren el bus porque las deja más cerca.",
+        "un_dia": "Riega la huerta, organiza la reunión del grupo de personas mayores en el centro comunitario y en la tarde le lee en voz alta a su hermana.",
+        "frase": "Antes me faltaban pupitres; ahora en la reunión de mayores faltan sillas.",
+        "datos_usados": [
+          "anio_cruce",
+          "indice",
+          "pob_menor_15",
+          "equipamientos_asistencia_social",
+          "estaciones_metro"
+        ]
+      },
+      "2050": {
+        "nombre": "Francisco Javier Marulanda",
+        "edad": 84,
+        "sexo": "hombre",
+        "vive_con": "con su esposa",
+        "de_que_vive": "Fue electricista independiente, cotizó a ratos y no alcanzó la pensión. Vive de un auxilio para personas mayores, de lo que envía una hija y de arreglos pequeños que todavía hace a los vecinos.",
+        "salud_cerca": "El centro de salud del corregimiento sigue siendo uno solo y casi siempre lo encuentra lleno de gente de su edad; va temprano con su esposa y esperan con paciencia.",
+        "como_se_mueve": "Camina trayectos cortos y descansa en el camino; para ir a la ciudad va con su esposa en el cable y evita salir cuando ella no puede acompañarlo.",
+        "un_dia": "Revisa la caja de herramientas, atiende a algún vecino que lo llama por un enchufe dañado, almuerza con su esposa y en la tarde saluda a los pocos niños que pasan por la cuadra.",
+        "frase": "Mientras pueda cambiar un tomacorriente, yo sigo siendo útil y cobro lo justo.",
+        "datos_usados": [
+          "pob_65_mas",
+          "pob_menor_15",
+          "indice",
+          "personas_por_hogar",
+          "equipamientos_salud",
+          "estrato_predominante"
+        ]
+      }
+    }
+  }
+}

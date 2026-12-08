@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.local)",
+      "Read(./vendor-ref/public/data/edificios.pmtiles)",
+      "Read(./vendor-ref/public/data/siniestros.pmtiles)",
+      "Edit(./vendor-ref/**)",
+      "Write(./vendor-ref/**)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)"
+    ]
+  }
+}
